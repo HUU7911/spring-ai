@@ -13,7 +13,7 @@ spring:
   mongodb:
     uri: ${MONGO_URL}
   datasource:
-    url: jdbc:postgresql://localhost:5432/chat_ai
+    url: ${POSTGRES_DB}
     username: postgres
     password: ${POSTGRES_PASSWORD}
     driver-class-name: org.postgresql.Driver

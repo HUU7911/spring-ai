@@ -25,15 +25,15 @@ import java.time.Instant;
 
 @Service
 @RequiredArgsConstructor
-@FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
+@FieldDefaults(level = AccessLevel.PRIVATE)
 public class ConversationService {
 
     @NonFinal
     static String DEFAULT_TITLE = "New conversation";
 
-    ConversationMapper conversationMapper;
-    ConversationRepository conversationRepository;
-    ChatMessageRepository chatMessageRepository;
+    final ConversationMapper conversationMapper;
+    final ConversationRepository conversationRepository;
+    final ChatMessageRepository chatMessageRepository;
 
     @Value("${spring.ai.google.genai.chat.model:gemini-flash-lite-latest}")
     private String model;
