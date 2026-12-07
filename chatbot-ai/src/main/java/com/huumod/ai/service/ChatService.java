@@ -12,7 +12,9 @@ import com.huumod.ai.exception.AppException;
 import com.huumod.ai.exception.ErrorCode;
 import com.huumod.ai.mapper.ChatMessageMapper;
 import com.huumod.ai.repository.ChatMessageRepository;
+import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
+import lombok.experimental.FieldDefaults;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.messages.AssistantMessage;
 import org.springframework.ai.chat.messages.Message;
@@ -20,7 +22,6 @@ import org.springframework.ai.chat.messages.SystemMessage;
 import org.springframework.ai.chat.messages.UserMessage;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
-import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Service;
 
 import java.time.Instant;
@@ -30,6 +31,7 @@ import java.util.List;
 
 @Service
 @RequiredArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 public class ChatService {
 
     private static final int HISTORY_LIMIT = 20;
@@ -112,45 +114,29 @@ public class ChatService {
         }
     }
 
-    public PageResponse<ChatMessageResponse> getMessages(
-            String conversationId,
-            int page,
-            int size
-    ) {
+    public PageResponse<ChatMessageResponse> getMessages(String conversationId, int page, int size) {
         conversationService.getOwnedConversation(conversationId);
 
         if (page < 0 || size < 1 || size > 100) {
             throw new IllegalArgumentException("Invalid pagination parameters");
         }
 
-        var messages = chatMessageRepository
-                .findAllByConversationIdOrderByCreatedDateAsc(
-                        conversationId,
-                        PageRequest.of(
-                                page,
-                                size,
-                                Sort.by(Sort.Direction.ASC, "createdDate")
-                        )
-                );
+        var messages = chatMessageRepository.findAllByConversationIdOrderByCreatedDateAsc(conversationId,
+                PageRequest.of(page, size, Sort.by(Sort.Direction.ASC, "createdDate")));
 
         PageResponse<ChatMessageResponse> response = new PageResponse<>();
         response.setCurrentPage(messages.getNumber());
         response.setPageSize(messages.getSize());
         response.setTotalPages(messages.getTotalPages());
         response.setTotalElements(messages.getTotalElements());
-        response.setData(
-                chatMessageMapper.toChatMessageResponses(messages.getContent())
-        );
+        response.setData(chatMessageMapper.toChatMessageResponses(messages.getContent()));
 
         return response;
     }
 
     private List<Message> buildPromptMessages(String conversationId) {
         List<ChatMessage> history = chatMessageRepository
-                .findTop20ByConversationIdAndStatusOrderByCreatedDateDesc(
-                        conversationId,
-                        MessageStatus.COMPLETED
-                );
+                .findTop20ByConversationIdAndStatusOrderByCreatedDateDesc(conversationId, MessageStatus.COMPLETED);
 
         Collections.reverse(history);
 

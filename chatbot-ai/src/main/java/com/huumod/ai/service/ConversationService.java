@@ -9,9 +9,13 @@ import com.huumod.ai.exception.ErrorCode;
 import com.huumod.ai.mapper.ConversationMapper;
 import com.huumod.ai.repository.ChatMessageRepository;
 import com.huumod.ai.repository.ConversationRepository;
+import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
+import lombok.experimental.FieldDefaults;
+import lombok.experimental.NonFinal;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Service;
@@ -21,19 +25,20 @@ import java.time.Instant;
 
 @Service
 @RequiredArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 public class ConversationService {
 
-    private static final String DEFAULT_TITLE = "New conversation";
+    @NonFinal
+    static String DEFAULT_TITLE = "New conversation";
 
-    private final ConversationMapper conversationMapper;
-    private final ConversationRepository conversationRepository;
-    private final ChatMessageRepository chatMessageRepository;
+    ConversationMapper conversationMapper;
+    ConversationRepository conversationRepository;
+    ChatMessageRepository chatMessageRepository;
 
     @Value("${spring.ai.google.genai.chat.model:gemini-flash-lite-latest}")
     private String model;
 
     public ConversationResponse create(ConversationRequest request) {
-        Instant now = Instant.now();
 
         Conversation conversation = Conversation.builder()
                 .userId(getCurrentUserId())
@@ -41,43 +46,33 @@ public class ConversationService {
                         ? request.getTitle().trim()
                         : DEFAULT_TITLE)
                 .model(model)
-                .createdDate(now)
-                .modifiedDate(now)
+                .createdDate(Instant.now())
+                .modifiedDate(Instant.now())
                 .build();
 
-        return conversationMapper.toConversationResponse(
-                conversationRepository.save(conversation)
-        );
+        conversation = conversationRepository.save(conversation);
+
+        return conversationMapper.toConversationResponse(conversation);
     }
 
-    public PageResponse<ConversationResponse> getMyConversations(int page, int size) {
-        validatePage(page, size);
+    public PageResponse<ConversationResponse> getMyConversations(int page, int size) {validatePage(page, size);
 
-        var conversations = conversationRepository.findAllByUserId(
-                getCurrentUserId(),
-                PageRequest.of(
-                        page,
-                        size,
-                        Sort.by(Sort.Direction.DESC, "modifiedDate")
-                )
-        );
+        Sort sort = Sort.by("modifiedDate").descending();
+        Pageable pageable = PageRequest.of(page-1, size, sort);
+        var conversations = conversationRepository.findAllByUserId(getCurrentUserId(), pageable);
 
         PageResponse<ConversationResponse> response = new PageResponse<>();
         response.setCurrentPage(conversations.getNumber());
         response.setPageSize(conversations.getSize());
         response.setTotalPages(conversations.getTotalPages());
         response.setTotalElements(conversations.getTotalElements());
-        response.setData(
-                conversationMapper.toConversationResponseList(conversations.getContent())
-        );
+        response.setData(conversationMapper.toConversationResponseList(conversations.getContent()));
 
         return response;
     }
 
     public ConversationResponse getById(String id) {
-        return conversationMapper.toConversationResponse(
-                getOwnedConversation(id)
-        );
+        return conversationMapper.toConversationResponse(getOwnedConversation(id));
     }
 
     public ConversationResponse update(String id, ConversationRequest request) {
@@ -90,9 +85,7 @@ public class ConversationService {
         conversation.setTitle(request.getTitle().trim());
         conversation.setModifiedDate(Instant.now());
 
-        return conversationMapper.toConversationResponse(
-                conversationRepository.save(conversation)
-        );
+        return conversationMapper.toConversationResponse(conversationRepository.save(conversation));
     }
 
     public void delete(String id) {
@@ -103,8 +96,8 @@ public class ConversationService {
     }
 
     public Conversation getOwnedConversation(String id) {
-        return conversationRepository.findByIdAndUserId(id, getCurrentUserId())
-                .orElseThrow(() -> new AppException(ErrorCode.CONVERSATION_NOT_FOUND));
+        return conversationRepository.findByIdAndUserId(id, getCurrentUserId()).orElseThrow(
+                () -> new AppException(ErrorCode.CONVERSATION_NOT_FOUND));
     }
 
     private String getCurrentUserId() {
