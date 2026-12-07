@@ -68,7 +68,7 @@ services:
       - backend
     # Backend chỉ cho CORS từ localhost:3000 và localhost:5173
     ports:
-      - "3000:80"
+      - "5173:80"
     networks: [chatbot-net]
 
 networks:
