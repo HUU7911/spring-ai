@@ -165,6 +165,7 @@ function Sidebar() {
 
           <div className="foot-links">
             <NavLink to="/profile">Hồ sơ</NavLink>
+            <NavLink to="/settings">Cài đặt</NavLink>
 
             {isAdmin && (
                 <NavLink to="/admin">Quản trị</NavLink>

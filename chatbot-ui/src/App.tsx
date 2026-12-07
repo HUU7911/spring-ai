@@ -8,6 +8,7 @@ import { ChatPage } from './pages/ChatPage'
 import { GoogleCallbackPage } from './pages/GoogleCallbackPage'
 import { LoginPage } from './pages/LoginPage'
 import { ProfilePage } from './pages/ProfilePage'
+import { SettingsPage } from './pages/SettingsPage'
 import { RegisterPage } from './pages/RegisterPage'
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
       <Route element={<RequireAuth />}>
         <Route path="/chat/:conversationId?" element={<ChatPage />} />
         <Route path="/profile" element={<ProfilePage />} />
+        <Route path="/settings" element={<SettingsPage />} />
         <Route
           path="/admin"
           element={
