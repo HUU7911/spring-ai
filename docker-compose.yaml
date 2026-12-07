@@ -1,23 +1,78 @@
 services:
   postgres:
-    image: postgres:latest
-    container_name: shop-postgres
+    image: postgres:17-alpine
+    container_name: chatbot-postgres
+    restart: unless-stopped
     environment:
-      POSTGRES_DB: shop
-      POSTGRES_USER: shop
-      POSTGRES_PASSWORD: shop
-    ports:
-      - "5432:5432"
+      POSTGRES_DB: chat_ai
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Hãy đặt POSTGRES_PASSWORD trong file .env}
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d chat_ai"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks: [chatbot-net]
 
   mongodb:
-    image: mongo:latest
-    container_name: shop-mongodb
-    ports:
-      - "27017:27017"
+    image: mongo:8
+    container_name: chatbot-mongodb
+    restart: unless-stopped
     volumes:
       - mongodb_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks: [chatbot-net]
+
+  backend:
+    build:
+      context: ./chatbot-ai
+    container_name: chatbot-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+    environment:
+      # Ghi đè datasource trong application.yaml (đang trỏ localhost)
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/chat_ai
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      MONGO_URL: mongodb://mongodb:27017/chat_ai
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Hãy đặt GEMINI_API_KEY trong file .env}
+      SIGNER_KEY: ${SIGNER_KEY:?Hãy đặt SIGNER_KEY trong file .env}
+      VALID: ${VALID:-1}
+      REFRESHABLE: ${REFRESHABLE:-120}
+      CLIENT_ID: ${CLIENT_ID:-}
+      CLIENT_SECRET: ${CLIENT_SECRET:-}
+      REDIRECT_URL: ${REDIRECT_URL:-}
+    ports:
+      - "8080:8080"
+    networks: [chatbot-net]
+
+  frontend:
+    build:
+      context: ./chatbot-ui
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8080/api/v1}
+        VITE_GOOGLE_CLIENT_ID: ${VITE_GOOGLE_CLIENT_ID:-}
+        VITE_GOOGLE_REDIRECT_URI: ${VITE_GOOGLE_REDIRECT_URI:-}
+    container_name: chatbot-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    # Backend chỉ cho CORS từ localhost:3000 và localhost:5173
+    ports:
+      - "3000:80"
+    networks: [chatbot-net]
+
+networks:
+  chatbot-net:
 
 volumes:
   postgres_data:
