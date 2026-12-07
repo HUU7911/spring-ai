@@ -15,6 +15,7 @@ import com.huumod.ai.repository.ChatMessageRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.FieldDefaults;
+import lombok.experimental.NonFinal;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.messages.AssistantMessage;
 import org.springframework.ai.chat.messages.Message;
@@ -34,19 +35,18 @@ import java.util.List;
 @FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 public class ChatService {
 
-    private static final int HISTORY_LIMIT = 20;
-
-    private static final String SYSTEM_PROMPT = """
+    @NonFinal
+    static String SYSTEM_PROMPT = """
             You are a helpful AI assistant.
             Answer clearly and accurately.
             Use the conversation history to understand the user's context.
             If you do not know an answer, state that you do not know.
             """;
 
-    private final ChatClient chatClient;
-    private final ConversationService conversationService;
-    private final ChatMessageRepository chatMessageRepository;
-    private final ChatMessageMapper chatMessageMapper;
+    ChatClient chatClient;
+    ConversationService conversationService;
+    ChatMessageRepository chatMessageRepository;
+    ChatMessageMapper chatMessageMapper;
 
     public ChatTurnResponse chat(ChatMessageRequest request) {
         var conversation = conversationService.getOwnedConversation(
