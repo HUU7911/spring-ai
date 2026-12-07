@@ -1,4 +1,3 @@
-
 package com.huumod.ai.service;
 
 import com.huumod.ai.constant.MessageRole;
@@ -49,18 +48,14 @@ public class ChatService {
     ChatMessageMapper chatMessageMapper;
 
     public ChatTurnResponse chat(ChatMessageRequest request) {
-        var conversation = conversationService.getOwnedConversation(
-                request.getConversationId()
-        );
-
-        Instant now = Instant.now();
+        var conversation = conversationService.getOwnedConversation(request.getConversationId());
 
         ChatMessage userMessage = ChatMessage.builder()
                 .conversationId(conversation.getId())
                 .role(MessageRole.USER)
                 .content(request.getMessage().trim())
                 .status(MessageStatus.COMPLETED)
-                .createdDate(now)
+                .createdDate(Instant.now())
                 .build();
 
         userMessage = chatMessageRepository.save(userMessage);
