@@ -14,7 +14,7 @@ cd spring-ai
 
 ```bash
 cd chatbot-ai
-./mvnw run::springboot
+mvn spring-boot:run
 ```
 
 ## Running frontend
