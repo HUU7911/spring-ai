@@ -31,13 +31,13 @@ Dự án gồm 4 container chạy bằng Docker Compose:
 
 | Service | Image / Build | Vai trò | Cổng (host) |
 |---|---|---|---|
-| `frontend` | build từ `chatbot-ui/` (Node 22 → nginx) | Giao diện React | **3000** |
+| `frontend` | build từ `chatbot-ui/` (Node 22 → nginx) | Giao diện React | **5173** |
 | `backend` | build từ `chatbot-ai/` (Maven + Java 25) | Spring Boot + Spring AI (Gemini) | **8080** |
 | `postgres` | `postgres:17-alpine` | Dữ liệu user, role, hội thoại (JPA) | không mở |
 | `mongodb` | `mongo:8` | Lưu trữ MongoDB của backend | không mở |
 
 ```
-Trình duyệt ──► frontend (nginx :3000) 
+Trình duyệt ──► frontend (nginx :5173) 
      │
      └────────► backend (:8080/api/v1) ──► postgres (chat_ai)
                                       └─► mongodb  (chat_ai)
@@ -93,15 +93,15 @@ Lưu ý:
 ### Đăng nhập Google (tùy chọn)
 
 1. Tạo OAuth client (Web application) trong Google Cloud Console.
-2. Thêm Authorized redirect URI: `http://localhost:3000/authenticate`.
+2. Thêm Authorized redirect URI: `http://localhost:5173/authenticate`.
 3. Điền vào `.env`:
 
    ```
    CLIENT_ID=<client-id>
    CLIENT_SECRET=<client-secret>
-   REDIRECT_URL=http://localhost:3000/authenticate
+   REDIRECT_URL=http://localhost:5173/authenticate
    VITE_GOOGLE_CLIENT_ID=<client-id>
-   VITE_GOOGLE_REDIRECT_URI=http://localhost:3000/authenticate
+   VITE_GOOGLE_REDIRECT_URI=http://localhost:5173/authenticate
    ```
 
 ## 4. Chạy
@@ -121,7 +121,7 @@ docker compose logs -f backend
 
 Khi log backend hiển thị `Started ChatbotAiApplication`, mở:
 
-- Giao diện: http://localhost:3000
+- Giao diện: http://localhost:5173
 - API: http://localhost:8080/api/v1
 
 ## 5. Lệnh thường dùng
@@ -165,10 +165,10 @@ Dữ liệu nằm trong hai volume `postgres_data` và `mongodb_data`.
 
 Cấu hình mặc định dành cho chạy ở `localhost`. Khi đưa lên domain (ví dụ `https://chat.example.com`), cần làm thêm:
 
-1. **Sửa CORS trong code.** Backend hiện chỉ cho phép origin `http://localhost:3000` và `http://localhost:5173` (file `chatbot-ai/src/main/java/com/huumod/ai/configuration/SecurityConfig.java`). Thêm domain frontend của bạn vào danh sách `addAllowedOrigin(...)`, hoặc đưa danh sách này ra biến môi trường.
+1. **Sửa CORS trong code.** Backend hiện chỉ cho phép origin `http://localhost:5173` và `http://localhost:3000` (file `chatbot-ai/src/main/java/com/huumod/ai/configuration/SecurityConfig.java`). Thêm domain frontend của bạn vào danh sách `addAllowedOrigin(...)`, hoặc đưa danh sách này ra biến môi trường.
 2. **Đổi `VITE_API_URL`** trong `.env` thành URL công khai của backend, ví dụ `https://api.example.com/api/v1`, rồi build lại frontend.
 3. **Cập nhật URL Google OAuth** (`REDIRECT_URL`, `VITE_GOOGLE_REDIRECT_URI` và Authorized redirect URI trong Google Cloud Console) sang domain thật.
-4. **Bật HTTPS** bằng reverse proxy (Nginx, Caddy, Traefik...) đặt phía trước hai cổng 3000 và 8080.
+4. **Bật HTTPS** bằng reverse proxy (Nginx, Caddy, Traefik...) đặt phía trước hai cổng 5173 và 8080.
 5. **Mở firewall** chỉ cho các cổng cần thiết. Hai database không mở cổng ra ngoài, nên giữ nguyên như vậy.
 6. Dùng `SIGNER_KEY` và `POSTGRES_PASSWORD` riêng, mạnh, khác môi trường dev.
 
@@ -177,12 +177,12 @@ Cấu hình mặc định dành cho chạy ở `localhost`. Khi đưa lên domai
 | Triệu chứng | Nguyên nhân / cách xử lý |
 |---|---|
 | `Hãy đặt GEMINI_API_KEY trong file .env` | Thiếu biến bắt buộc. Kiểm tra file `.env` nằm cùng thư mục với `docker-compose.yaml`. |
-| Frontend báo lỗi CORS | Origin truy cập không nằm trong danh sách CORS. Truy cập bằng `http://localhost:3000` hoặc xem mục 7. |
+| Frontend báo lỗi CORS | Origin truy cập không nằm trong danh sách CORS. Truy cập bằng `http://localhost:5173` hoặc xem mục 7. |
 | Frontend gọi API sai địa chỉ | `VITE_API_URL` được nhúng lúc build. Sửa `.env` rồi chạy `docker compose up -d --build frontend`. |
 | Backend lỗi `password authentication failed` | Postgres chỉ đọc `POSTGRES_PASSWORD` lần khởi tạo đầu tiên. Nếu đã đổi mật khẩu sau đó, hoặc dùng lại volume cũ, hãy chạy `docker compose down -v` (xóa dữ liệu) hoặc đổi mật khẩu bằng `ALTER USER`. |
 | Backend lỗi JWT `secret must contain at least 32 bytes` | `SIGNER_KEY` quá ngắn. |
 | Lỗi gọi AI (401/403/429) | `GEMINI_API_KEY` sai, hết hạn hoặc vượt hạn mức. |
-| `port is already allocated` | Cổng 3000 hoặc 8080 đang bị chiếm. Sửa mapping `ports` trong `docker-compose.yaml` (lưu ý CORS chỉ cho phép cổng 3000 và 5173). |
+| `port is already allocated` | Cổng 5173 hoặc 8080 đang bị chiếm. Sửa mapping `ports` trong `docker-compose.yaml` (lưu ý CORS chỉ cho phép cổng 5173 và 3000). |
 | Không tải được image `maven:3.9-eclipse-temurin-25` hoặc `eclipse-temurin:25-jre` | Kiểm tra mạng và `docker pull` thủ công. Nếu tag chưa có ở registry của bạn, cập nhật tag Java 25 mới nhất tương ứng. |
 | Build backend hết bộ nhớ | Tăng RAM cho Docker (Docker Desktop → Settings → Resources). |
 
