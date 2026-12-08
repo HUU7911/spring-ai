@@ -1,0 +1,22 @@
+[
+  {
+	"name": "ADMIN",
+	"description": "has role admin",
+	"permissions" : [
+	  {
+		"name": "POST",
+		"description": "matches post"
+	  }
+	]
+  },
+  {
+	"name": "USER",
+	"description": "has role user",
+	"permissions": [
+	  {
+		"name": "READ",
+		"description": "read posting and load file"
+	  }
+	]
+  }
+]

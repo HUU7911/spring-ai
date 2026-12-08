@@ -1,0 +1,22 @@
+[
+  {
+	"id" : "",
+	"username": "trihuu",
+	"password": "trihuutran7911.com",
+	"firstName": "tran",
+	"lastName": "huu",
+	"email": "trihuutran4@gmail.com",
+	"roles": [
+	  {
+		"name": "ADMIN",
+		"description": "has role admin",
+		"permissions" : [
+		  {
+			"name": "POST",
+			"description": "matches post"
+		  }
+		]
+	  }
+	]
+  }
+]

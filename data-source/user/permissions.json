@@ -1,0 +1,14 @@
+[
+  {
+	"name": "APPROVED_POST",
+	"description": "has posting"
+  },
+  {
+	"name": "READ",
+	"description": "read posting and load file"
+  },
+  {
+	"name": "POST",
+	"description": "matches post"
+  }
+]
