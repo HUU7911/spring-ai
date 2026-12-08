@@ -18,7 +18,6 @@ import org.springframework.stereotype.Component;
 import tools.jackson.databind.ObjectMapper;
 
 import java.io.File;
-import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
@@ -52,7 +51,7 @@ public class ApplicationConfigInit {
         };
     }
 
-    private void createAdmin() throws IOException {
+    private void createAdmin() {
         File file = new File(FILE_PATH + "user.json");
 
         User[] users = objectMapper.readValue(file, User[].class);
@@ -64,7 +63,7 @@ public class ApplicationConfigInit {
         userRepository.saveAll(userAdmin);
     }
 
-    private void createPermissions() throws IOException {
+    private void createPermissions() {
         File file = new File(FILE_PATH + "permissions.json");
 
         Permission[] permissions = objectMapper.readValue(file, Permission[].class);
@@ -76,7 +75,7 @@ public class ApplicationConfigInit {
         permissionRepository.saveAll(permissionList);
     }
 
-    private void createRole() throws IOException {
+    private void createRole() {
         File file = new File(FILE_PATH + "/roles.json");
 
         Role[] roles = objectMapper.readValue(file, Role[].class);
