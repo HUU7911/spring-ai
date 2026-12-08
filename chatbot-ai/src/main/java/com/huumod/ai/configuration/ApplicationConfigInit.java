@@ -1,8 +1,10 @@
 package com.huumod.ai.configuration;
 
 import com.huumod.ai.constant.RoleDefine;
+import com.huumod.ai.entity.Permission;
 import com.huumod.ai.entity.Role;
 import com.huumod.ai.entity.User;
+import com.huumod.ai.repository.PermissionRepository;
 import com.huumod.ai.repository.RoleRepository;
 import com.huumod.ai.repository.UserRepository;
 import lombok.AccessLevel;
@@ -12,60 +14,77 @@ import lombok.experimental.NonFinal;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
-import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Component;
+import tools.jackson.databind.ObjectMapper;
 
-import java.time.LocalDate;
-import java.util.HashSet;
+import java.io.File;
+import java.io.IOException;
+import java.util.Arrays;
+import java.util.List;
 
 @Slf4j
+@Component
 @RequiredArgsConstructor
-@Configuration
 @FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 public class ApplicationConfigInit {
 
-    PasswordEncoder passwordEncoder;
-
     @NonFinal
-    final String ADMIN_USERNAME = "admin";
+    private static final String FILE_PATH = "data-source/user/";
 
-    @NonFinal
-    final String ADMIN_PASSWORD = "12345678";
+    UserRepository userRepository;
+    RoleRepository roleRepository;
+    PermissionRepository permissionRepository;
+    ObjectMapper objectMapper;
 
     @Bean
-    ApplicationRunner initApplicationRunner(UserRepository userRepository, RoleRepository roleRepository) {
+    public ApplicationRunner applicationRunner() {
         return _ -> {
-            if (userRepository.findByUsername("admin").isEmpty()) {
-
-                roleRepository.save(Role.builder()
-                        .name(RoleDefine.USER.name())
-                        .description("has role user")
-                        .build()
-                );
-
-                Role adminRole = roleRepository.save(
-                        Role.builder()
-                                .name(RoleDefine.ADMIN.name())
-                                .description("has role admin")
-                                .build()
-                );
-
-                var roles = new HashSet<Role>();
-                roles.add(adminRole);
-
-                User user = User.builder()
-                        .username(ADMIN_USERNAME)
-                        .password(passwordEncoder.encode(ADMIN_PASSWORD))
-                        .roles(roles)
-                        .firstName("tran")
-                        .lastName("huu")
-                        .email("trihuutran4@gmail.com")
-                        .birthDate(LocalDate.of(2006, 4, 5))
-                        .build();
-                userRepository.save(user);
-                log.info("admin user has created with admin username: {}", ADMIN_USERNAME);
+            if (permissionRepository.count() == 0) {
+                createPermissions();
+                log.info("created permissions");
+            }else if (roleRepository.count() == 0) {
+                createRole();
+                log.info("created role");
+            } else if (userRepository.existsByUsername("admin")) {
+                createAdmin();
+                log.info("created role has name: {}", RoleDefine.ADMIN.name());
             }
-            log.info("Application has been initialized...");
         };
+    }
+
+    private void createAdmin() throws IOException {
+        File file = new File(FILE_PATH + "user.json");
+
+        User[] users = objectMapper.readValue(file, User[].class);
+
+        List<User> userAdmin = Arrays.stream(users)
+                .filter(get -> get.getId() != null)
+                .toList();
+
+        userRepository.saveAll(userAdmin);
+    }
+
+    private void createPermissions() throws IOException {
+        File file = new File(FILE_PATH + "permissions.json");
+
+        Permission[] permissions = objectMapper.readValue(file, Permission[].class);
+
+        List<Permission> permissionList = Arrays.stream(permissions)
+                .filter(get -> get.getName() != null)
+                .toList();
+
+        permissionRepository.saveAll(permissionList);
+    }
+
+    private void createRole() throws IOException {
+        File file = new File(FILE_PATH + "/roles.json");
+
+        Role[] roles = objectMapper.readValue(file, Role[].class);
+
+        List<Role> roleList = Arrays.stream(roles)
+                .filter(get -> get.getName() != null)
+                .toList();
+
+        roleRepository.saveAll(roleList);
     }
 }

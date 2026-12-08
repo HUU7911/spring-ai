@@ -142,8 +142,7 @@ public class AuthenticationService {
                 .authenticated(true)
                 .build();
     }
-
-
+    
     private SignedJWT verifyToken(String token, boolean isRefresh)
             throws JOSEException, ParseException {
 
