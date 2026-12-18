@@ -30,3 +30,22 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive local seed data
+/src/main/resources/data-source/user/user.json
+
+# IDE
+.idea/
+*.iml
+
+# Build
+target/
+
+# Logs
+*.log
+

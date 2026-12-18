@@ -1,12 +1,12 @@
 package com.huumod.ai.rag.ingestion;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
+import tools.jackson.core.JacksonException;
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.ObjectMapper;
 
 import java.time.Instant;
 import java.util.List;
@@ -21,7 +21,6 @@ public class IngestionStateRepository {
 
     @PostConstruct
     public void initialize() {
-
         jdbcTemplate.execute("""
             CREATE TABLE IF NOT EXISTS rag_ingestion_state (
                 source_key VARCHAR(255) PRIMARY KEY,
@@ -32,21 +31,32 @@ public class IngestionStateRepository {
         """);
     }
 
-
     public Optional<IngestionState> find(String sourceKey) {
+
         String sql = """
-        SELECT source_key, content_hash, document_ids, indexed_at
-        FROM ingestion_state
-        WHERE source_key = ?
+            SELECT source_key, content_hash, document_ids, indexed_at
+            FROM rag_ingestion_state
+            WHERE source_key = ?
         """;
 
-        List<IngestionState> results = jdbcTemplate.query(sql, (rs, rowNum) -> {
+        List<IngestionState> results = jdbcTemplate.query(
+                sql,
+                (rs, rowNum) -> {
+
                     List<String> documentIds;
 
                     try {
-                        documentIds = objectMapper.readValue(rs.getString("document_ids"), new TypeReference<>() {});
-                    } catch (JsonProcessingException e) {
-                        throw new IllegalStateException("Cannot deserialize document_ids for source: " + sourceKey, e);
+                        documentIds = objectMapper.readValue(
+                                rs.getString("document_ids"),
+                                new TypeReference<List<String>>() {}
+                        );
+
+                    } catch (JacksonException e) {
+                        throw new IllegalStateException(
+                                "Cannot deserialize document_ids for source: "
+                                        + sourceKey,
+                                e
+                        );
                     }
 
                     return new IngestionState(
@@ -62,7 +72,11 @@ public class IngestionStateRepository {
         return results.stream().findFirst();
     }
 
-    public void save(String sourceKey, String hash, List<String> documentIds) throws Exception {
+    public void save(
+            String sourceKey,
+            String hash,
+            List<String> documentIds
+    ) throws JacksonException {
 
         String json = objectMapper.writeValueAsString(documentIds);
 

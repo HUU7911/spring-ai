@@ -37,16 +37,20 @@ public class ApplicationConfigInit {
 
     @Bean
     public ApplicationRunner applicationRunner() {
-        return _ -> {
+        return args -> {
             if (permissionRepository.count() == 0) {
                 createPermissions();
-                log.info("created permissions");
-            }else if (roleRepository.count() == 0) {
+                log.info("Created permissions");
+            }
+
+            if (roleRepository.count() == 0) {
                 createRole();
-                log.info("created role");
-            } else if (userRepository.existsByUsername("admin")) {
+                log.info("Created roles");
+            }
+
+            if (!userRepository.existsByUsername("admin")) {
                 createAdmin();
-                log.info("created role has name: {}", RoleDefine.ADMIN.name());
+                log.info("Created admin account");
             }
         };
     }

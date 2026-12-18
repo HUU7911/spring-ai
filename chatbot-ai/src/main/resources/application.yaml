@@ -5,38 +5,45 @@ spring:
   ai:
     model:
       chat: google-genai
+      embedding: google-genai
 
     google:
       genai:
         api-key: ${GEMINI_API_KEY}
+
         chat:
           options:
-            model: gemini-flash-lite-latest
+            model: ${GEMINI_CHAT_MODEL}
             temperature: 0.3
+
+        embedding:
+          text:
+            options:
+              model: ${GEMINI_EMBEDDING_MODEL}
+
+    vectorstore:
+      qdrant:
+        host: ${QDRANT_HOST}
+        port: ${QDRANT_PORT}
+        collection-name: ${QDRANT_COLLECTION}
+        initialize-schema: true
 
   mongodb:
     uri: ${MONGO_URL}
 
   datasource:
     url: ${POSTGRES_DB}
-    username: ${DB_USERNAME:postgres}
+    username: postgres
     password: ${POSTGRES_PASSWORD}
     driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
       ddl-auto: update
-    show-sql: true
+    show-sql: false
     properties:
       hibernate:
         format_sql: true
-
-  vectorstore:
-    qdrant:
-      host: localhost
-      port: 6334
-      collection-name: onetechphone_knowledge
-      initialize-schema: true
 
 server:
   port: 8080
@@ -53,3 +60,19 @@ app:
     client-id: ${CLIENT_ID}
     client-secret: ${CLIENT_SECRET}
     redirect-url: ${REDIRECT_URL}
+
+  bootstrap:
+    admin:
+      username: ${APP_BOOTSTRAP_ADMIN_USERNAME:}
+      password: ${APP_BOOTSTRAP_ADMIN_PASSWORD:}
+      email: ${APP_BOOTSTRAP_ADMIN_EMAIL:}
+
+  rag:
+    ingestion:
+      enabled: ${RAG_INGESTION_ENABLED}
+      skip-if-unchanged: true
+      sources:
+        products: classpath:data-source/product/iphone_models.json
+        faq: classpath:data-source/product/faq_policies.json
+        scenarios: classpath:data-source/product/buying_scenarios.json
+        comparisons: classpath:data-source/product/model_comparisons.json
