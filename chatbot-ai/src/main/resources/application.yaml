@@ -1,29 +1,42 @@
 spring:
   application:
     name: chatbot-ai
+
   ai:
     model:
       chat: google-genai
+
     google:
       genai:
         api-key: ${GEMINI_API_KEY}
         chat:
-          model: gemini-flash-lite-latest
-          temperature: 0.7
+          options:
+            model: gemini-flash-lite-latest
+            temperature: 0.3
+
   mongodb:
     uri: ${MONGO_URL}
+
   datasource:
     url: ${POSTGRES_DB}
-    username: postgres
+    username: ${DB_USERNAME:postgres}
     password: ${POSTGRES_PASSWORD}
     driver-class-name: org.postgresql.Driver
+
   jpa:
     hibernate:
       ddl-auto: update
     show-sql: true
     properties:
       hibernate:
-        format_sql: false
+        format_sql: true
+
+  vectorstore:
+    qdrant:
+      host: localhost
+      port: 6334
+      collection-name: onetechphone_knowledge
+      initialize-schema: true
 
 server:
   port: 8080

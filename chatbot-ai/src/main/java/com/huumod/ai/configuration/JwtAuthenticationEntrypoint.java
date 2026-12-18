@@ -1,6 +1,6 @@
 package com.huumod.ai.configuration;
 
-import com.huumod.ai.dto.ApiResponse;
+import com.huumod.ai.common.ApiResponse;
 import com.huumod.ai.exception.ErrorCode;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

@@ -1,12 +1,12 @@
 package com.huumod.ai.configuration;
 
 import com.huumod.ai.constant.RoleDefine;
-import com.huumod.ai.entity.Permission;
-import com.huumod.ai.entity.Role;
-import com.huumod.ai.entity.User;
-import com.huumod.ai.repository.PermissionRepository;
-import com.huumod.ai.repository.RoleRepository;
-import com.huumod.ai.repository.UserRepository;
+import com.huumod.ai.identity.entity.Permission;
+import com.huumod.ai.identity.entity.Role;
+import com.huumod.ai.identity.entity.User;
+import com.huumod.ai.identity.repository.PermissionRepository;
+import com.huumod.ai.identity.repository.RoleRepository;
+import com.huumod.ai.identity.repository.UserRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.FieldDefaults;
