@@ -4,6 +4,7 @@ import com.huumod.ai.constant.RoleDefine;
 import com.huumod.ai.dto.request.*;
 import com.huumod.ai.dto.response.AuthenticationResponse;
 import com.huumod.ai.dto.response.IntrospectResponse;
+import com.huumod.ai.dto.response.OutboundUserResponse;
 import com.huumod.ai.entity.InvalidateToken;
 import com.huumod.ai.entity.Role;
 import com.huumod.ai.entity.User;
@@ -120,16 +121,7 @@ public class AuthenticationService {
         var user = userRepository.findByEmail(userInfo.getEmail()).orElse(null);
 
         if (Objects.isNull(user)) {
-            Set<Role> roles = new HashSet<>();
-            roleRepository.findById(RoleDefine.USER.name()).ifPresent(roles::add);
-            user = userRepository.save(User.builder()
-                    .username(userInfo.getName())
-                    .password(passwordEncoder.encode(userInfo.getFamilyName()))
-                    .firstName(userInfo.getFamilyName())
-                    .lastName(userInfo.getGivenName())
-                    .email(userInfo.getEmail())
-                    .roles(roles)
-                    .build());
+            user = toUser(userInfo);
         }
 
         String token = generateToken(user);
@@ -138,6 +130,20 @@ public class AuthenticationService {
                 .token(token)
                 .authenticated(true)
                 .build();
+    }
+
+    private User toUser(OutboundUserResponse response) {
+        Set<Role> roles = new HashSet<>();
+        roleRepository.findById(RoleDefine.USER.name()).ifPresent(roles::add);
+        return userRepository.save(User.builder()
+                        .id(response.getId())
+                        .username(response.getName())
+                        .password(passwordEncoder.encode(response.getName()))
+                        .firstName(response.getGivenName())
+                        .lastName(response.getFamilyName())
+                        .email(response.getEmail())
+                        .roles(roles)
+                .build());
     }
     
     private SignedJWT verifyToken(String token, boolean isRefresh)
