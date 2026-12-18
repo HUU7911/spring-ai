@@ -53,19 +53,19 @@ public class AuthenticationService {
     String SIGNER_KEY;
 
     @Value("${jwt.valid-duration}")
-    int validateDuration;
+    int VALID_DURATION;
 
     @Value("${jwt.refreshable-duration}")
-    int refreshableDuration;
+    int REFRESHABLE_DURATION;
 
     @Value("${app.config.client-id}")
-    String clientId;
+    String CLIENT_ID;
 
     @Value("${app.config.client-secret}")
-    String clientSecret;
+    String CLIENT_SECRET;
 
     @Value("${app.config.redirect-url}")
-    String redirectUrl;
+    String REDIRECT_URL;
 
     @NonFinal
     static final String GRANT_TYPE = "authorization_code";
@@ -112,9 +112,9 @@ public class AuthenticationService {
     public AuthenticationResponse outboundAuthenticate(String code) {
         var response = outboundIdentityClient.token(ExchangeTokenRequest.builder()
                 .code(code)
-                .clientId(clientId)
-                .clientSecret(clientSecret)
-                .redirectUri(redirectUrl)
+                .clientId(CLIENT_ID)
+                .clientSecret(CLIENT_SECRET)
+                .redirectUri(REDIRECT_URL)
                 .grantType(GRANT_TYPE)
                 .build());
 
@@ -157,11 +157,9 @@ public class AuthenticationService {
         }
 
         Date expiryTime = isRefresh
-                ? new Date(
-                claims.getIssueTime().toInstant()
-                        .plus(refreshableDuration, ChronoUnit.SECONDS)
-                        .toEpochMilli()
-        )
+                ? new Date(claims.getIssueTime().toInstant()
+                    .plus(REFRESHABLE_DURATION, ChronoUnit.SECONDS)
+                    .toEpochMilli())
                 : claims.getExpirationTime();
 
         if (expiryTime == null || !expiryTime.after(new Date())) {
@@ -231,10 +229,9 @@ public class AuthenticationService {
                 .subject(user.getId())
                 .issuer("huumod.com")
                 .issueTime(new Date())
-                .expirationTime(new Date(
-                        Instant.now().plus(validateDuration, ChronoUnit.SECONDS).toEpochMilli()
-                ))
-                .jwtID(UUID.randomUUID().toString())
+                .expirationTime(new Date(Instant.now()
+                        .plus(VALID_DURATION, ChronoUnit.SECONDS).toEpochMilli())
+                ).jwtID(UUID.randomUUID().toString())
                 .claim("scope", buildScope(user))
                 .build();
 
