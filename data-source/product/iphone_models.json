@@ -1,0 +1,2354 @@
+{
+	"meta": {
+		"title": "Thông tin chi tiết các mẫu iPhone từ iPhone 8 đến iPhone 18 / iPhone Duo",
+		"generated": "2026-12-18",
+		"total_models": 40,
+		"units": {
+			"size_in": "inch",
+			"dimensions_mm": "mm (cao x rộng x dày)",
+			"weight_g": "gram",
+			"battery_mah": "mAh",
+			"storage_gb": "GB",
+			"launch_price_usd": "USD, giá khởi điểm tại Mỹ"
+		},
+		"disclaimer": "Dữ liệu cũ (iPhone 8 đến 16) tổng hợp từ kiến thức sẵn có; dữ liệu iPhone 17e, 18 Pro, 18 Pro Max, iPhone Duo lấy từ tìm kiếm web. Các trường null hoặc có 'note' là chưa xác minh được. Dung lượng pin, RAM của nhiều đời do Apple không công bố nên là số từ bên thứ ba. Nên đối chiếu apple.com trước khi dùng cho mục đích quan trọng."
+	},
+	"models": [
+		{
+			"name": "iPhone 8",
+			"family": "iPhone 8",
+			"release_year": 2017,
+			"release_date": "2017-09-22",
+			"launch_price_usd": 699,
+			"storage_gb": [
+				64,
+				256
+			],
+			"chip": "A11 Bionic",
+			"ram_gb": 2,
+			"display": {
+				"size_in": 4.7,
+				"type": "LCD (Retina HD)",
+				"resolution": "1334x750",
+				"ppi": 326,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP f/1.8 OIS"
+				],
+				"front": "7MP f/2.2"
+			},
+			"battery_mah": 1821,
+			"weight_g": 148,
+			"dimensions_mm": {
+				"height": 138.4,
+				"width": 67.3,
+				"depth": 7.3
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP67",
+			"biometric": "Touch ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Silver",
+				"Space Gray",
+				"Gold"
+			],
+			"ios_at_launch": "iOS 11",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 1,
+			"slug": "iphone-8"
+		},
+		{
+			"name": "iPhone 8 Plus",
+			"family": "iPhone 8",
+			"release_year": 2017,
+			"release_date": "2017-09-22",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				64,
+				256
+			],
+			"chip": "A11 Bionic",
+			"ram_gb": 3,
+			"display": {
+				"size_in": 5.5,
+				"type": "LCD (Retina HD)",
+				"resolution": "1920x1080",
+				"ppi": 401,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP tele 2x f/2.8"
+				],
+				"front": "7MP f/2.2"
+			},
+			"battery_mah": 2691,
+			"weight_g": 202,
+			"dimensions_mm": {
+				"height": 158.4,
+				"width": 78.1,
+				"depth": 7.5
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP67",
+			"biometric": "Touch ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Silver",
+				"Space Gray",
+				"Gold"
+			],
+			"ios_at_launch": "iOS 11",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 2,
+			"slug": "iphone-8-plus"
+		},
+		{
+			"name": "iPhone X",
+			"family": "iPhone X",
+			"release_year": 2017,
+			"release_date": "2017-11-03",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				64,
+				256
+			],
+			"chip": "A11 Bionic",
+			"ram_gb": 3,
+			"display": {
+				"size_in": 5.8,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2436x1125",
+				"ppi": 458,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP tele 2x f/2.4 OIS"
+				],
+				"front": "7MP TrueDepth"
+			},
+			"battery_mah": 2716,
+			"weight_g": 174,
+			"dimensions_mm": {
+				"height": 143.6,
+				"width": 70.9,
+				"depth": 7.7
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP67",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Space Gray",
+				"Silver"
+			],
+			"ios_at_launch": "iOS 11",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 3,
+			"slug": "iphone-x"
+		},
+		{
+			"name": "iPhone XR",
+			"family": "iPhone XR",
+			"release_year": 2018,
+			"release_date": "2018-10-26",
+			"launch_price_usd": 749,
+			"storage_gb": [
+				64,
+				128,
+				256
+			],
+			"chip": "A12 Bionic",
+			"ram_gb": 3,
+			"display": {
+				"size_in": 6.1,
+				"type": "LCD (Retina HD)",
+				"resolution": "1792x828",
+				"ppi": 326,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP f/1.8 OIS"
+				],
+				"front": "7MP TrueDepth"
+			},
+			"battery_mah": 2942,
+			"weight_g": 194,
+			"dimensions_mm": {
+				"height": 150.9,
+				"width": 75.7,
+				"depth": 8.3
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP67",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Black",
+				"White",
+				"Blue",
+				"Yellow",
+				"Coral",
+				"(PRODUCT)RED"
+			],
+			"ios_at_launch": "iOS 12",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 4,
+			"slug": "iphone-xr"
+		},
+		{
+			"name": "iPhone XS",
+			"family": "iPhone XS",
+			"release_year": 2018,
+			"release_date": "2018-09-21",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				64,
+				256,
+				512
+			],
+			"chip": "A12 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 5.8,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2436x1125",
+				"ppi": 458,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP tele 2x f/2.4 OIS"
+				],
+				"front": "7MP TrueDepth"
+			},
+			"battery_mah": 2658,
+			"weight_g": 177,
+			"dimensions_mm": {
+				"height": 143.6,
+				"width": 70.9,
+				"depth": 7.7
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (2m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Space Gray",
+				"Silver",
+				"Gold"
+			],
+			"ios_at_launch": "iOS 12",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 5,
+			"slug": "iphone-xs"
+		},
+		{
+			"name": "iPhone XS Max",
+			"family": "iPhone XS",
+			"release_year": 2018,
+			"release_date": "2018-09-21",
+			"launch_price_usd": 1099,
+			"storage_gb": [
+				64,
+				256,
+				512
+			],
+			"chip": "A12 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 6.5,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2688x1242",
+				"ppi": 458,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP tele 2x f/2.4 OIS"
+				],
+				"front": "7MP TrueDepth"
+			},
+			"battery_mah": 3174,
+			"weight_g": 208,
+			"dimensions_mm": {
+				"height": 157.5,
+				"width": 77.4,
+				"depth": 7.7
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (2m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Space Gray",
+				"Silver",
+				"Gold"
+			],
+			"ios_at_launch": "iOS 12",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 6,
+			"slug": "iphone-xs-max"
+		},
+		{
+			"name": "iPhone 11",
+			"family": "iPhone 11",
+			"release_year": 2019,
+			"release_date": "2019-09-20",
+			"launch_price_usd": 699,
+			"storage_gb": [
+				64,
+				128,
+				256
+			],
+			"chip": "A13 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 6.1,
+				"type": "LCD (Retina HD)",
+				"resolution": "1792x828",
+				"ppi": 326,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 3110,
+			"weight_g": 194,
+			"dimensions_mm": {
+				"height": 150.9,
+				"width": 75.7,
+				"depth": 8.3
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (2m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Purple",
+				"Yellow",
+				"Green",
+				"Black",
+				"White",
+				"(PRODUCT)RED"
+			],
+			"ios_at_launch": "iOS 13",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 7,
+			"slug": "iphone-11"
+		},
+		{
+			"name": "iPhone 11 Pro",
+			"family": "iPhone 11",
+			"release_year": 2019,
+			"release_date": "2019-09-20",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				64,
+				256,
+				512
+			],
+			"chip": "A13 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 5.8,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2436x1125",
+				"ppi": 458,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP tele 2x f/2.0 OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 3046,
+			"weight_g": 188,
+			"dimensions_mm": {
+				"height": 144.0,
+				"width": 71.4,
+				"depth": 8.1
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (4m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Midnight Green",
+				"Space Gray",
+				"Silver",
+				"Gold"
+			],
+			"ios_at_launch": "iOS 13",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 8,
+			"slug": "iphone-11-pro"
+		},
+		{
+			"name": "iPhone 11 Pro Max",
+			"family": "iPhone 11",
+			"release_year": 2019,
+			"release_date": "2019-09-20",
+			"launch_price_usd": 1099,
+			"storage_gb": [
+				64,
+				256,
+				512
+			],
+			"chip": "A13 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 6.5,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2688x1242",
+				"ppi": 458,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.8 OIS",
+					"12MP tele 2x f/2.0 OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 3969,
+			"weight_g": 226,
+			"dimensions_mm": {
+				"height": 158.0,
+				"width": 77.8,
+				"depth": 8.1
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (4m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Midnight Green",
+				"Space Gray",
+				"Silver",
+				"Gold"
+			],
+			"ios_at_launch": "iOS 13",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 9,
+			"slug": "iphone-11-pro-max"
+		},
+		{
+			"name": "iPhone SE (thế hệ 2)",
+			"family": "iPhone SE",
+			"release_year": 2020,
+			"release_date": "2020-04-24",
+			"launch_price_usd": 399,
+			"storage_gb": [
+				64,
+				128,
+				256
+			],
+			"chip": "A13 Bionic",
+			"ram_gb": 3,
+			"display": {
+				"size_in": 4.7,
+				"type": "LCD (Retina HD)",
+				"resolution": "1334x750",
+				"ppi": 326,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP f/1.8 OIS"
+				],
+				"front": "7MP f/2.2"
+			},
+			"battery_mah": 1821,
+			"weight_g": 148,
+			"dimensions_mm": {
+				"height": 138.4,
+				"width": 67.3,
+				"depth": 7.3
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP67",
+			"biometric": "Touch ID",
+			"port": "Lightning",
+			"network": "4G LTE",
+			"colors": [
+				"Black",
+				"White",
+				"(PRODUCT)RED"
+			],
+			"ios_at_launch": "iOS 13",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 10,
+			"slug": "iphone-se-gen2"
+		},
+		{
+			"name": "iPhone 12 mini",
+			"family": "iPhone 12",
+			"release_year": 2020,
+			"release_date": "2020-11-13",
+			"launch_price_usd": 699,
+			"storage_gb": [
+				64,
+				128,
+				256
+			],
+			"chip": "A14 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 5.4,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2340x1080",
+				"ppi": 476,
+				"refresh_hz": 60,
+				"features": [
+					"HDR10",
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.6 OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 2227,
+			"weight_g": 135,
+			"dimensions_mm": {
+				"height": 131.5,
+				"width": 64.6,
+				"depth": 7.4
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Black",
+				"White",
+				"(PRODUCT)RED",
+				"Green",
+				"Blue",
+				"Purple (2021)"
+			],
+			"ios_at_launch": "iOS 14",
+			"extra": {
+				"wireless_charging": "MagSafe 12W / Qi 7.5W"
+			},
+			"id": 11,
+			"slug": "iphone-12-mini"
+		},
+		{
+			"name": "iPhone 12",
+			"family": "iPhone 12",
+			"release_year": 2020,
+			"release_date": "2020-10-23",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				64,
+				128,
+				256
+			],
+			"chip": "A14 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"HDR10",
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.6 OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 2815,
+			"weight_g": 164,
+			"dimensions_mm": {
+				"height": 146.7,
+				"width": 71.5,
+				"depth": 7.4
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Black",
+				"White",
+				"(PRODUCT)RED",
+				"Green",
+				"Blue",
+				"Purple (2021)"
+			],
+			"ios_at_launch": "iOS 14",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 12,
+			"slug": "iphone-12"
+		},
+		{
+			"name": "iPhone 12 Pro",
+			"family": "iPhone 12",
+			"release_year": 2020,
+			"release_date": "2020-10-23",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A14 Bionic",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"HDR10",
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.6 OIS",
+					"12MP tele 2x f/2.0",
+					"12MP ultra wide f/2.4",
+					"LiDAR"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 2815,
+			"weight_g": 189,
+			"dimensions_mm": {
+				"height": 146.7,
+				"width": 71.5,
+				"depth": 7.4
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Graphite",
+				"Silver",
+				"Gold",
+				"Pacific Blue"
+			],
+			"ios_at_launch": "iOS 14",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 13,
+			"slug": "iphone-12-pro"
+		},
+		{
+			"name": "iPhone 12 Pro Max",
+			"family": "iPhone 12",
+			"release_year": 2020,
+			"release_date": "2020-11-13",
+			"launch_price_usd": 1099,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A14 Bionic",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.7,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2778x1284",
+				"ppi": 458,
+				"refresh_hz": 60,
+				"features": [
+					"HDR10",
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.6 sensor-shift OIS",
+					"12MP tele 2.5x f/2.2",
+					"12MP ultra wide f/2.4",
+					"LiDAR"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 3687,
+			"weight_g": 228,
+			"dimensions_mm": {
+				"height": 160.8,
+				"width": 78.1,
+				"depth": 7.4
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Graphite",
+				"Silver",
+				"Gold",
+				"Pacific Blue"
+			],
+			"ios_at_launch": "iOS 14",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 14,
+			"slug": "iphone-12-pro-max"
+		},
+		{
+			"name": "iPhone 13 mini",
+			"family": "iPhone 13",
+			"release_year": 2021,
+			"release_date": "2021-09-24",
+			"launch_price_usd": 699,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A15 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 5.4,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2340x1080",
+				"ppi": 476,
+				"refresh_hz": 60,
+				"features": [
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.6 sensor-shift OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 2438,
+			"weight_g": 141,
+			"dimensions_mm": {
+				"height": 131.5,
+				"width": 64.2,
+				"depth": 7.65
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Pink",
+				"Blue",
+				"Midnight",
+				"Starlight",
+				"(PRODUCT)RED",
+				"Green (2022)"
+			],
+			"ios_at_launch": "iOS 15",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 15,
+			"slug": "iphone-13-mini"
+		},
+		{
+			"name": "iPhone 13",
+			"family": "iPhone 13",
+			"release_year": 2021,
+			"release_date": "2021-09-24",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A15 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.6 sensor-shift OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 3240,
+			"weight_g": 174,
+			"dimensions_mm": {
+				"height": 146.7,
+				"width": 71.5,
+				"depth": 7.65
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Pink",
+				"Blue",
+				"Midnight",
+				"Starlight",
+				"(PRODUCT)RED",
+				"Green (2022)"
+			],
+			"ios_at_launch": "iOS 15",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 16,
+			"slug": "iphone-13"
+		},
+		{
+			"name": "iPhone 13 Pro",
+			"family": "iPhone 13",
+			"release_year": 2021,
+			"release_date": "2021-09-24",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				128,
+				256,
+				512,
+				1024
+			],
+			"chip": "A15 Bionic (GPU 5 nhân)",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.1,
+				"type": "LTPO OLED (Super Retina XDR ProMotion)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 10-120Hz",
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.5 sensor-shift OIS",
+					"12MP tele 3x f/2.8 OIS",
+					"12MP ultra wide f/1.8 (macro)",
+					"LiDAR"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 3095,
+			"weight_g": 204,
+			"dimensions_mm": {
+				"height": 146.7,
+				"width": 71.5,
+				"depth": 7.65
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Graphite",
+				"Gold",
+				"Silver",
+				"Sierra Blue",
+				"Alpine Green (2022)"
+			],
+			"ios_at_launch": "iOS 15",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 17,
+			"slug": "iphone-13-pro"
+		},
+		{
+			"name": "iPhone 13 Pro Max",
+			"family": "iPhone 13",
+			"release_year": 2021,
+			"release_date": "2021-09-24",
+			"launch_price_usd": 1099,
+			"storage_gb": [
+				128,
+				256,
+				512,
+				1024
+			],
+			"chip": "A15 Bionic (GPU 5 nhân)",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.7,
+				"type": "LTPO OLED (Super Retina XDR ProMotion)",
+				"resolution": "2778x1284",
+				"ppi": 458,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 10-120Hz",
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.5 sensor-shift OIS",
+					"12MP tele 3x f/2.8 OIS",
+					"12MP ultra wide f/1.8 (macro)",
+					"LiDAR"
+				],
+				"front": "12MP TrueDepth"
+			},
+			"battery_mah": 4352,
+			"weight_g": 238,
+			"dimensions_mm": {
+				"height": 160.8,
+				"width": 78.1,
+				"depth": 7.65
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Graphite",
+				"Gold",
+				"Silver",
+				"Sierra Blue",
+				"Alpine Green (2022)"
+			],
+			"ios_at_launch": "iOS 15",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 18,
+			"slug": "iphone-13-pro-max"
+		},
+		{
+			"name": "iPhone SE (thế hệ 3)",
+			"family": "iPhone SE",
+			"release_year": 2022,
+			"release_date": "2022-03-18",
+			"launch_price_usd": 429,
+			"storage_gb": [
+				64,
+				128,
+				256
+			],
+			"chip": "A15 Bionic",
+			"ram_gb": 4,
+			"display": {
+				"size_in": 4.7,
+				"type": "LCD (Retina HD)",
+				"resolution": "1334x750",
+				"ppi": 326,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"12MP f/1.8 OIS"
+				],
+				"front": "7MP f/2.2"
+			},
+			"battery_mah": 2018,
+			"weight_g": 144,
+			"dimensions_mm": {
+				"height": 138.4,
+				"width": 67.3,
+				"depth": 7.3
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP67",
+			"biometric": "Touch ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Midnight",
+				"Starlight",
+				"(PRODUCT)RED"
+			],
+			"ios_at_launch": "iOS 15",
+			"extra": {
+				"wireless_charging": "Qi (7.5W)"
+			},
+			"id": 19,
+			"slug": "iphone-se-gen3"
+		},
+		{
+			"name": "iPhone 14",
+			"family": "iPhone 14",
+			"release_year": 2022,
+			"release_date": "2022-09-16",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A15 Bionic (GPU 5 nhân)",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.5 sensor-shift OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 3279,
+			"weight_g": 172,
+			"dimensions_mm": {
+				"height": 146.7,
+				"width": 71.5,
+				"depth": 7.8
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Blue",
+				"Purple",
+				"Midnight",
+				"Starlight",
+				"(PRODUCT)RED",
+				"Yellow (2023)"
+			],
+			"ios_at_launch": "iOS 16",
+			"extra": {
+				"features": [
+					"Crash Detection",
+					"Emergency SOS qua vệ tinh"
+				],
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 20,
+			"slug": "iphone-14"
+		},
+		{
+			"name": "iPhone 14 Plus",
+			"family": "iPhone 14",
+			"release_year": 2022,
+			"release_date": "2022-10-07",
+			"launch_price_usd": 899,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A15 Bionic (GPU 5 nhân)",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.7,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2778x1284",
+				"ppi": 458,
+				"refresh_hz": 60,
+				"features": [
+					"Ceramic Shield"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"12MP wide f/1.5 sensor-shift OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4325,
+			"weight_g": 203,
+			"dimensions_mm": {
+				"height": 160.8,
+				"width": 78.1,
+				"depth": 7.8
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Blue",
+				"Purple",
+				"Midnight",
+				"Starlight",
+				"(PRODUCT)RED",
+				"Yellow (2023)"
+			],
+			"ios_at_launch": "iOS 16",
+			"extra": {
+				"features": [
+					"Crash Detection",
+					"Emergency SOS qua vệ tinh"
+				],
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 21,
+			"slug": "iphone-14-plus"
+		},
+		{
+			"name": "iPhone 14 Pro",
+			"family": "iPhone 14",
+			"release_year": 2022,
+			"release_date": "2022-09-16",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				128,
+				256,
+				512,
+				1024
+			],
+			"chip": "A16 Bionic",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.1,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2556x1179",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 1-120Hz",
+					"Always-On",
+					"Dynamic Island",
+					"2000 nits ngoài trời"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide f/1.78 sensor-shift OIS",
+					"12MP tele 3x f/2.8",
+					"12MP ultra wide f/2.2",
+					"LiDAR"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 3200,
+			"weight_g": 206,
+			"dimensions_mm": {
+				"height": 147.5,
+				"width": 71.5,
+				"depth": 7.85
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Space Black",
+				"Silver",
+				"Gold",
+				"Deep Purple"
+			],
+			"ios_at_launch": "iOS 16",
+			"extra": {
+				"features": [
+					"Crash Detection",
+					"Emergency SOS qua vệ tinh"
+				],
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 22,
+			"slug": "iphone-14-pro"
+		},
+		{
+			"name": "iPhone 14 Pro Max",
+			"family": "iPhone 14",
+			"release_year": 2022,
+			"release_date": "2022-09-16",
+			"launch_price_usd": 1099,
+			"storage_gb": [
+				128,
+				256,
+				512,
+				1024
+			],
+			"chip": "A16 Bionic",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.7,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2796x1290",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 1-120Hz",
+					"Always-On",
+					"Dynamic Island",
+					"2000 nits ngoài trời"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide f/1.78 sensor-shift OIS",
+					"12MP tele 3x f/2.8",
+					"12MP ultra wide f/2.2",
+					"LiDAR"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4323,
+			"weight_g": 240,
+			"dimensions_mm": {
+				"height": 160.7,
+				"width": 77.6,
+				"depth": 7.85
+			},
+			"build": "Kính + khung thép không gỉ",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "Lightning",
+			"network": "5G",
+			"colors": [
+				"Space Black",
+				"Silver",
+				"Gold",
+				"Deep Purple"
+			],
+			"ios_at_launch": "iOS 16",
+			"extra": {
+				"features": [
+					"Crash Detection",
+					"Emergency SOS qua vệ tinh"
+				],
+				"wireless_charging": "MagSafe 15W / Qi 7.5W"
+			},
+			"id": 23,
+			"slug": "iphone-14-pro-max"
+		},
+		{
+			"name": "iPhone 15",
+			"family": "iPhone 15",
+			"release_year": 2023,
+			"release_date": "2023-09-22",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A16 Bionic",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2556x1179",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Dynamic Island",
+					"2000 nits ngoài trời"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide f/1.6 sensor-shift OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 3349,
+			"weight_g": 171,
+			"dimensions_mm": {
+				"height": 147.6,
+				"width": 71.6,
+				"depth": 7.8
+			},
+			"build": "Kính nhuộm màu + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 2)",
+			"network": "5G",
+			"colors": [
+				"Pink",
+				"Yellow",
+				"Green",
+				"Blue",
+				"Black"
+			],
+			"ios_at_launch": "iOS 17",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi2 15W"
+			},
+			"id": 24,
+			"slug": "iphone-15"
+		},
+		{
+			"name": "iPhone 15 Plus",
+			"family": "iPhone 15",
+			"release_year": 2023,
+			"release_date": "2023-09-22",
+			"launch_price_usd": 899,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A16 Bionic",
+			"ram_gb": 6,
+			"display": {
+				"size_in": 6.7,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2796x1290",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Dynamic Island",
+					"2000 nits ngoài trời"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide f/1.6 sensor-shift OIS",
+					"12MP ultra wide f/2.4"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4383,
+			"weight_g": 201,
+			"dimensions_mm": {
+				"height": 160.9,
+				"width": 77.8,
+				"depth": 7.8
+			},
+			"build": "Kính nhuộm màu + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 2)",
+			"network": "5G",
+			"colors": [
+				"Pink",
+				"Yellow",
+				"Green",
+				"Blue",
+				"Black"
+			],
+			"ios_at_launch": "iOS 17",
+			"extra": {
+				"wireless_charging": "MagSafe 15W / Qi2 15W"
+			},
+			"id": 25,
+			"slug": "iphone-15-plus"
+		},
+		{
+			"name": "iPhone 15 Pro",
+			"family": "iPhone 15",
+			"release_year": 2023,
+			"release_date": "2023-09-22",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				128,
+				256,
+				512,
+				1024
+			],
+			"chip": "A17 Pro (3nm)",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.1,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2556x1179",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 1-120Hz",
+					"Always-On",
+					"Dynamic Island"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide f/1.78 sensor-shift OIS",
+					"12MP tele 3x f/2.8",
+					"12MP ultra wide f/2.2"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 3274,
+			"weight_g": 187,
+			"dimensions_mm": {
+				"height": 146.6,
+				"width": 70.6,
+				"depth": 8.25
+			},
+			"build": "Kính + khung titan",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 3, 10Gbps)",
+			"network": "5G",
+			"colors": [
+				"Natural Titanium",
+				"Blue Titanium",
+				"White Titanium",
+				"Black Titanium"
+			],
+			"ios_at_launch": "iOS 17",
+			"extra": {
+				"features": [
+					"Action button"
+				],
+				"wireless_charging": "MagSafe 15W / Qi2 15W"
+			},
+			"id": 26,
+			"slug": "iphone-15-pro"
+		},
+		{
+			"name": "iPhone 15 Pro Max",
+			"family": "iPhone 15",
+			"release_year": 2023,
+			"release_date": "2023-09-22",
+			"launch_price_usd": 1199,
+			"storage_gb": [
+				256,
+				512,
+				1024
+			],
+			"chip": "A17 Pro (3nm)",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.7,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2796x1290",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 1-120Hz",
+					"Always-On",
+					"Dynamic Island"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide f/1.78 sensor-shift OIS",
+					"12MP tele 5x f/2.8 tetraprism",
+					"12MP ultra wide f/2.2"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4441,
+			"weight_g": 221,
+			"dimensions_mm": {
+				"height": 159.9,
+				"width": 76.7,
+				"depth": 8.25
+			},
+			"build": "Kính + khung titan",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 3, 10Gbps)",
+			"network": "5G",
+			"colors": [
+				"Natural Titanium",
+				"Blue Titanium",
+				"White Titanium",
+				"Black Titanium"
+			],
+			"ios_at_launch": "iOS 17",
+			"extra": {
+				"features": [
+					"Action button"
+				],
+				"wireless_charging": "MagSafe 15W / Qi2 15W"
+			},
+			"id": 27,
+			"slug": "iphone-15-pro-max"
+		},
+		{
+			"name": "iPhone 16",
+			"family": "iPhone 16",
+			"release_year": 2024,
+			"release_date": "2024-09-20",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A18",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2556x1179",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Dynamic Island",
+					"2000 nits ngoài trời"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion f/1.6 sensor-shift OIS",
+					"12MP ultra wide f/2.2"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 3561,
+			"weight_g": 170,
+			"dimensions_mm": {
+				"height": 147.6,
+				"width": 71.6,
+				"depth": 7.8
+			},
+			"build": "Kính nhuộm màu + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G",
+			"colors": [
+				"Ultramarine",
+				"Teal",
+				"Pink",
+				"White",
+				"Black"
+			],
+			"ios_at_launch": "iOS 18",
+			"extra": {
+				"features": [
+					"Camera Control",
+					"Action button",
+					"Apple Intelligence"
+				],
+				"wireless_charging": "MagSafe 25W / Qi2 15W"
+			},
+			"id": 28,
+			"slug": "iphone-16"
+		},
+		{
+			"name": "iPhone 16 Plus",
+			"family": "iPhone 16",
+			"release_year": 2024,
+			"release_date": "2024-09-20",
+			"launch_price_usd": 899,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A18",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.7,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2796x1290",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Dynamic Island",
+					"2000 nits ngoài trời"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion f/1.6 sensor-shift OIS",
+					"12MP ultra wide f/2.2"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4674,
+			"weight_g": 199,
+			"dimensions_mm": {
+				"height": 160.9,
+				"width": 77.8,
+				"depth": 7.8
+			},
+			"build": "Kính nhuộm màu + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G",
+			"colors": [
+				"Ultramarine",
+				"Teal",
+				"Pink",
+				"White",
+				"Black"
+			],
+			"ios_at_launch": "iOS 18",
+			"extra": {
+				"features": [
+					"Camera Control",
+					"Action button",
+					"Apple Intelligence"
+				],
+				"wireless_charging": "MagSafe 25W / Qi2 15W"
+			},
+			"id": 29,
+			"slug": "iphone-16-plus"
+		},
+		{
+			"name": "iPhone 16 Pro",
+			"family": "iPhone 16",
+			"release_year": 2024,
+			"release_date": "2024-09-20",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				128,
+				256,
+				512,
+				1024
+			],
+			"chip": "A18 Pro (3nm)",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.3,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2622x1206",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 1-120Hz",
+					"Always-On",
+					"Dynamic Island"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion f/1.78",
+					"48MP ultra wide f/2.2",
+					"12MP tele 5x f/2.8"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 3582,
+			"weight_g": 199,
+			"dimensions_mm": {
+				"height": 149.6,
+				"width": 71.5,
+				"depth": 8.25
+			},
+			"build": "Kính + khung titan",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 3, 10Gbps)",
+			"network": "5G",
+			"colors": [
+				"Black Titanium",
+				"White Titanium",
+				"Natural Titanium",
+				"Desert Titanium"
+			],
+			"ios_at_launch": "iOS 18",
+			"extra": {
+				"features": [
+					"Camera Control",
+					"Action button",
+					"Apple Intelligence"
+				],
+				"wireless_charging": "MagSafe 25W / Qi2 15W"
+			},
+			"id": 30,
+			"slug": "iphone-16-pro"
+		},
+		{
+			"name": "iPhone 16 Pro Max",
+			"family": "iPhone 16",
+			"release_year": 2024,
+			"release_date": "2024-09-20",
+			"launch_price_usd": 1199,
+			"storage_gb": [
+				256,
+				512,
+				1024
+			],
+			"chip": "A18 Pro (3nm)",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.9,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2868x1320",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion 1-120Hz",
+					"Always-On",
+					"Dynamic Island"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion f/1.78",
+					"48MP ultra wide f/2.2",
+					"12MP tele 5x f/2.8"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4685,
+			"weight_g": 227,
+			"dimensions_mm": {
+				"height": 163.0,
+				"width": 77.6,
+				"depth": 8.25
+			},
+			"build": "Kính + khung titan",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 3, 10Gbps)",
+			"network": "5G",
+			"colors": [
+				"Black Titanium",
+				"White Titanium",
+				"Natural Titanium",
+				"Desert Titanium"
+			],
+			"ios_at_launch": "iOS 18",
+			"extra": {
+				"features": [
+					"Camera Control",
+					"Action button",
+					"Apple Intelligence"
+				],
+				"wireless_charging": "MagSafe 25W / Qi2 15W"
+			},
+			"id": 31,
+			"slug": "iphone-16-pro-max"
+		},
+		{
+			"name": "iPhone 16e",
+			"family": "iPhone 16",
+			"release_year": 2025,
+			"release_date": "2025-02-28",
+			"launch_price_usd": 599,
+			"storage_gb": [
+				128,
+				256,
+				512
+			],
+			"chip": "A18",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 60
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion (1 camera, 2 trong 1)"
+				],
+				"front": "12MP f/1.9 autofocus"
+			},
+			"battery_mah": 4005,
+			"weight_g": 167,
+			"dimensions_mm": {
+				"height": 146.7,
+				"width": 71.5,
+				"depth": 7.8
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G (modem Apple C1)",
+			"colors": [
+				"Black",
+				"White"
+			],
+			"ios_at_launch": "iOS 18",
+			"extra": {
+				"features": [
+					"Action button",
+					"Apple Intelligence"
+				],
+				"wireless_charging": "Không hỗ trợ MagSafe, không sạc không dây"
+			},
+			"id": 32,
+			"slug": "iphone-16e"
+		},
+		{
+			"name": "iPhone 17",
+			"family": "iPhone 17",
+			"release_year": 2025,
+			"release_date": "2025-09-19",
+			"launch_price_usd": 799,
+			"storage_gb": [
+				256,
+				512
+			],
+			"chip": "A19",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.3,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2622x1206",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion",
+					"Always-On",
+					"Ceramic Shield 2",
+					"chống chói"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion Main",
+					"48MP Fusion Ultra Wide"
+				],
+				"front": "18MP Center Stage"
+			},
+			"battery_mah": 3692,
+			"weight_g": 177,
+			"dimensions_mm": {
+				"height": 149.6,
+				"width": 71.5,
+				"depth": 8.25
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68 (6m, 30 phút)",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G (modem C1X, chip N1)",
+			"colors": [
+				"Black",
+				"White",
+				"Mist Blue",
+				"Sage",
+				"Lavender"
+			],
+			"ios_at_launch": "iOS 26",
+			"extra": {
+				"features": [
+					"Camera Control",
+					"Action button",
+					"Apple Intelligence"
+				],
+				"wireless_charging": "MagSafe/Qi2 25W"
+			},
+			"note": "Dung lượng pin là số công bố ở một số thị trường, Apple không công bố chính thức.",
+			"id": 33,
+			"slug": "iphone-17"
+		},
+		{
+			"name": "iPhone Air",
+			"family": "iPhone 17",
+			"release_year": 2025,
+			"release_date": "2025-09-19",
+			"launch_price_usd": 999,
+			"storage_gb": [
+				256,
+				512,
+				1024
+			],
+			"chip": "A19 Pro",
+			"ram_gb": 12,
+			"display": {
+				"size_in": 6.5,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2736x1260",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion",
+					"Always-On",
+					"Ceramic Shield 2"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion Main (1 camera)"
+				],
+				"front": "18MP Center Stage"
+			},
+			"battery_mah": 3149,
+			"weight_g": 165,
+			"dimensions_mm": {
+				"height": 156.2,
+				"width": 74.7,
+				"depth": 5.64
+			},
+			"build": "Kính + khung titan",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G, chỉ eSIM (modem C1X)",
+			"colors": [
+				"Space Black",
+				"Cloud White",
+				"Light Gold",
+				"Sky Blue"
+			],
+			"ios_at_launch": "iOS 26",
+			"extra": {
+				"features": [
+					"Mỏng 5.6mm",
+					"Loa đơn"
+				],
+				"wireless_charging": "MagSafe/Qi2 20W"
+			},
+			"note": "Dung lượng pin là ước tính từ bên thứ ba.",
+			"id": 34,
+			"slug": "iphone-air"
+		},
+		{
+			"name": "iPhone 17 Pro",
+			"family": "iPhone 17",
+			"release_year": 2025,
+			"release_date": "2025-09-19",
+			"launch_price_usd": 1099,
+			"storage_gb": [
+				256,
+				512,
+				1024
+			],
+			"chip": "A19 Pro",
+			"ram_gb": 12,
+			"display": {
+				"size_in": 6.3,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2622x1206",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion",
+					"Always-On",
+					"Ceramic Shield 2"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion Main",
+					"48MP Fusion Ultra Wide",
+					"48MP Fusion Telephoto 4x (8x quang học)"
+				],
+				"front": "18MP Center Stage"
+			},
+			"battery_mah": 4252,
+			"weight_g": 206,
+			"dimensions_mm": {
+				"height": 150.0,
+				"width": 71.9,
+				"depth": 8.75
+			},
+			"build": "Khung nhôm unibody + buồng hơi tản nhiệt",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 3)",
+			"network": "5G (modem C1X, chip N1)",
+			"colors": [
+				"Silver",
+				"Cosmic Orange",
+				"Deep Blue"
+			],
+			"ios_at_launch": "iOS 26",
+			"extra": {
+				"wireless_charging": "MagSafe/Qi2 25W"
+			},
+			"note": "Dung lượng pin là số ước tính, Apple không công bố chính thức.",
+			"id": 35,
+			"slug": "iphone-17-pro"
+		},
+		{
+			"name": "iPhone 17 Pro Max",
+			"family": "iPhone 17",
+			"release_year": 2025,
+			"release_date": "2025-09-19",
+			"launch_price_usd": 1199,
+			"storage_gb": [
+				256,
+				512,
+				1024,
+				2048
+			],
+			"chip": "A19 Pro",
+			"ram_gb": 12,
+			"display": {
+				"size_in": 6.9,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2868x1320",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion",
+					"Always-On",
+					"Ceramic Shield 2"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion Main",
+					"48MP Fusion Ultra Wide",
+					"48MP Fusion Telephoto 4x (8x quang học)"
+				],
+				"front": "18MP Center Stage"
+			},
+			"battery_mah": 5088,
+			"weight_g": 233,
+			"dimensions_mm": {
+				"height": 163.4,
+				"width": 78.0,
+				"depth": 8.75
+			},
+			"build": "Khung nhôm unibody + buồng hơi tản nhiệt",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C (USB 3)",
+			"network": "5G (modem C1X, chip N1)",
+			"colors": [
+				"Silver",
+				"Cosmic Orange",
+				"Deep Blue"
+			],
+			"ios_at_launch": "iOS 26",
+			"extra": {
+				"wireless_charging": "MagSafe/Qi2 25W"
+			},
+			"note": "Dung lượng pin là số ước tính, Apple không công bố chính thức.",
+			"id": 36,
+			"slug": "iphone-17-pro-max"
+		},
+		{
+			"name": "iPhone 17e",
+			"family": "iPhone 17",
+			"release_year": 2026,
+			"release_date": "2026-03-11",
+			"launch_price_usd": 599,
+			"storage_gb": [
+				256,
+				512
+			],
+			"chip": "A19",
+			"ram_gb": 8,
+			"display": {
+				"size_in": 6.1,
+				"type": "OLED (Super Retina XDR)",
+				"resolution": "2532x1170",
+				"ppi": 460,
+				"refresh_hz": 60,
+				"features": [
+					"Ceramic Shield 2"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion (1 camera, có 2x tele quang học)"
+				],
+				"front": "12MP"
+			},
+			"battery_mah": 4000,
+			"weight_g": null,
+			"dimensions_mm": {
+				"height": null,
+				"width": null,
+				"depth": null
+			},
+			"build": "Kính + khung nhôm",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G (modem C1X)",
+			"colors": [
+				"Black",
+				"White",
+				"Soft Pink"
+			],
+			"ios_at_launch": "iOS 26",
+			"extra": {
+				"features": [
+					"Action button",
+					"MagSafe",
+					"Qi2 15W"
+				],
+				"wireless_charging": "MagSafe/Qi2 15W"
+			},
+			"note": "RAM, pin, độ phân giải/ppi là ước tính theo iPhone 16e và tin từ bên thứ ba. Giá: 256GB $599, 512GB $799.",
+			"id": 37,
+			"slug": "iphone-17e"
+		},
+		{
+			"name": "iPhone 18 Pro",
+			"family": "iPhone 18",
+			"release_year": 2026,
+			"release_date": "2026-09-18",
+			"launch_price_usd": null,
+			"storage_gb": [
+				256,
+				512,
+				1024,
+				2048
+			],
+			"chip": "A20 Pro (2nm)",
+			"ram_gb": 12,
+			"display": {
+				"size_in": 6.3,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2622x1206",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion",
+					"Always-On",
+					"Dynamic Island",
+					"Ceramic Shield 2"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion Main (khẩu độ biến thiên f/1.48-f/4.0)",
+					"48MP Fusion Ultra Wide",
+					"48MP Fusion Telephoto 4x (8x quang học)"
+				],
+				"front": "18MP Center Stage f/1.9"
+			},
+			"battery_mah": null,
+			"weight_g": 211,
+			"dimensions_mm": {
+				"height": null,
+				"width": null,
+				"depth": null
+			},
+			"build": "Khung nhôm unibody + Ceramic Shield 2 mặt trước, Ceramic Shield mặt sau",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G",
+			"colors": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"ios_at_launch": "iOS 27",
+			"extra": {
+				"battery_life_hours": {
+					"typical_use": 23,
+					"video_playback": 34,
+					"video_streaming": 31
+				},
+				"wireless_charging": "MagSafe 35W+; sạc nhanh 50% trong ~15 phút với adapter 60W"
+			},
+			"note": "Giá khởi điểm chưa xác minh được từ nguồn đã tra. Thông số camera chính (khẩu độ biến thiên) lấy từ trang Pro Max, có thể áp dụng cho cả hai.",
+			"id": 38,
+			"slug": "iphone-18-pro"
+		},
+		{
+			"name": "iPhone 18 Pro Max",
+			"family": "iPhone 18",
+			"release_year": 2026,
+			"release_date": "2026-09-18",
+			"launch_price_usd": 1299,
+			"storage_gb": [
+				256,
+				512,
+				1024,
+				2048
+			],
+			"chip": "A20 Pro (2nm)",
+			"ram_gb": 12,
+			"display": {
+				"size_in": 6.9,
+				"type": "LTPO OLED (Super Retina XDR)",
+				"resolution": "2868x1320",
+				"ppi": 460,
+				"refresh_hz": 120,
+				"features": [
+					"ProMotion",
+					"Always-On",
+					"Dynamic Island",
+					"Ceramic Shield 2"
+				]
+			},
+			"cameras": {
+				"rear": [
+					"48MP Fusion Main (khẩu độ biến thiên f/1.48-f/4.0)",
+					"48MP Fusion Ultra Wide",
+					"48MP Fusion Telephoto 4x (8x quang học)"
+				],
+				"front": "18MP Center Stage f/1.9"
+			},
+			"battery_mah": 5100,
+			"weight_g": 249,
+			"dimensions_mm": {
+				"height": 163.4,
+				"width": 78.0,
+				"depth": 8.75
+			},
+			"build": "Khung nhôm unibody + Ceramic Shield 2 mặt trước, Ceramic Shield mặt sau",
+			"water_resistance": "IP68",
+			"biometric": "Face ID",
+			"port": "USB-C",
+			"network": "5G",
+			"colors": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"ios_at_launch": "iOS 27",
+			"extra": {
+				"battery_life_hours": {
+					"typical_use": 29,
+					"video_playback": 43,
+					"video_streaming": 38
+				},
+				"wireless_charging": "MagSafe 35W+; sạc nhanh 50% trong ~15 phút với adapter 60W"
+			},
+			"note": "Dung lượng pin 5100mAh là số từ GSMArena trước khi ra mắt, chưa được Apple xác nhận. Giá $1,299 theo TechRepublic.",
+			"id": 39,
+			"slug": "iphone-18-pro-max"
+		},
+		{
+			"name": "iPhone Duo",
+			"family": "iPhone Duo",
+			"release_year": 2026,
+			"release_date": "2026-10-23",
+			"launch_price_usd": 1999,
+			"storage_gb": [],
+			"chip": "A20 Pro",
+			"ram_gb": null,
+			"display": {
+				"inner": {
+					"size_in": 7.6,
+					"type": "Super Retina XDR (gập)",
+					"resolution": "1878x2670"
+				},
+				"outer": {
+					"size_in": 5.4,
+					"type": "Super Retina XDR",
+					"resolution": "1398x2034"
+				}
+			},
+			"cameras": {
+				"rear": [
+					"48MP wide",
+					"48MP ultra wide"
+				],
+				"front": "Ngoài: 12MP Center Stage; trong: camera dưới màn hình"
+			},
+			"battery_mah": null,
+			"weight_g": 254,
+			"dimensions_mm": {
+				"height": 164.6,
+				"width": 117.8,
+				"depth": 5.2
+			},
+			"build": "Thiết kế gập kiểu hộ chiếu, bản lề ~100 chi tiết",
+			"water_resistance": "IP68",
+			"biometric": "Touch ID (nút nguồn)",
+			"port": "USB-C",
+			"network": "5G",
+			"colors": [
+				"Night Sky",
+				"Star White"
+			],
+			"ios_at_launch": "iOS 27",
+			"extra": {
+				"dimensions_closed_mm": {
+					"height": 84.1,
+					"width": 117.8,
+					"depth": 11.3
+				},
+				"features": [
+					"Kiến trúc 2 pin",
+					"Hỗ trợ Apple Pencil (USB-C), ra mắt sau"
+				],
+				"preorder_date": "2026-10-16",
+				"announced": "2026-09-09"
+			},
+			"note": "Kích thước (164.6x117.8x5.2) là khi mở; khi gập là 84.1x117.8x11.3. RAM, dung lượng lưu trữ và pin chưa xác minh được.",
+			"id": 40,
+			"slug": "iphone-duo"
+		}
+	],
+	"not_yet_released": [
+		{
+			"name": "iPhone 18",
+			"expected": "Xuân 2027",
+			"expected_price_usd": "~799-899 (tin đồn)",
+			"status": "Chưa ra mắt, chưa được Apple xác nhận"
+		},
+		{
+			"name": "iPhone 18e",
+			"expected": "Xuân 2027",
+			"expected_price_usd": "~599 (tin đồn)",
+			"status": "Chưa ra mắt, chưa được Apple xác nhận"
+		},
+		{
+			"name": "iPhone Air 2",
+			"expected": "Xuân 2027",
+			"expected_price_usd": "~999 (tin đồn)",
+			"status": "Chưa ra mắt, chưa được Apple xác nhận"
+		}
+	]
+}
