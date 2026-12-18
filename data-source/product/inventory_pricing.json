@@ -1,0 +1,1750 @@
+{
+	"meta": {
+		"currency": "VND",
+		"generated": "2026-12-18",
+		"sample_data": true,
+		"note": "DỮ LIỆU MẪU: giá và số lượng chỉ để thử nghiệm, cần thay bằng giá và tồn kho thực tế của cửa hàng.",
+		"total_skus": 101,
+		"condition_values": [
+			"new",
+			"used"
+		],
+		"used_grades": {
+			"A": {
+				"label": "Like new 99%",
+				"desc": "Gần như không trầy xước, pin >= 90%, đã kiểm tra đủ chức năng."
+			},
+			"B": {
+				"label": "Đẹp 95-98%",
+				"desc": "Có vết xước nhỏ ở khung hoặc mặt lưng, màn hình đẹp, pin >= 85%."
+			},
+			"C": {
+				"label": "Cũ 90-95%",
+				"desc": "Có xước rõ hoặc cấn nhẹ ở khung, màn hình không lỗi, pin >= 80%."
+			}
+		},
+		"fields": {
+			"stock": "Số lượng còn hàng, 0 = hết hàng",
+			"price_vnd": "Giá bán niêm yết, đã gồm VAT (giả định)"
+		}
+	},
+	"items": [
+		{
+			"sku": "N-16-128",
+			"model": "iPhone 16",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 128,
+			"price_vnd": 19500000,
+			"colors_available": [
+				"Ultramarine",
+				"Teal",
+				"Pink",
+				"White"
+			],
+			"stock": 4,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16-256",
+			"model": "iPhone 16",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 22500000,
+			"colors_available": [
+				"Ultramarine",
+				"Teal",
+				"Pink",
+				"White",
+				"Black"
+			],
+			"stock": 12,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16PLUS-128",
+			"model": "iPhone 16 Plus",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 128,
+			"price_vnd": 22500000,
+			"colors_available": [
+				"Ultramarine",
+				"Teal"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16PLUS-256",
+			"model": "iPhone 16 Plus",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 25500000,
+			"colors_available": [
+				"Ultramarine",
+				"Teal"
+			],
+			"stock": 7,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16PRO-128",
+			"model": "iPhone 16 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 128,
+			"price_vnd": 25500000,
+			"colors_available": [
+				"Black Titanium",
+				"White Titanium",
+				"Natural Titanium",
+				"Desert Titanium"
+			],
+			"stock": 2,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16PRO-256",
+			"model": "iPhone 16 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 28500000,
+			"colors_available": [
+				"Black Titanium",
+				"White Titanium",
+				"Natural Titanium",
+				"Desert Titanium"
+			],
+			"stock": 5,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16PROMAX-256",
+			"model": "iPhone 16 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 31500000,
+			"colors_available": [
+				"Black Titanium",
+				"White Titanium"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16PROMAX-512",
+			"model": "iPhone 16 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 37500000,
+			"colors_available": [
+				"Black Titanium",
+				"White Titanium",
+				"Natural Titanium"
+			],
+			"stock": 8,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16E-128",
+			"model": "iPhone 16e",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 128,
+			"price_vnd": 13900000,
+			"colors_available": [
+				"Black",
+				"White"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-16E-256",
+			"model": "iPhone 16e",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 16500000,
+			"colors_available": [
+				"Black",
+				"White"
+			],
+			"stock": 5,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17-256",
+			"model": "iPhone 17",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 24500000,
+			"colors_available": [
+				"Black",
+				"White"
+			],
+			"stock": 10,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17-512",
+			"model": "iPhone 17",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 31000000,
+			"colors_available": [
+				"Black",
+				"White",
+				"Mist Blue",
+				"Sage",
+				"Lavender"
+			],
+			"stock": 2,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-AIR-256",
+			"model": "iPhone Air",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 30500000,
+			"colors_available": [
+				"Space Black",
+				"Cloud White",
+				"Light Gold",
+				"Sky Blue"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-AIR-512",
+			"model": "iPhone Air",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 36500000,
+			"colors_available": [
+				"Space Black",
+				"Cloud White"
+			],
+			"stock": 12,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PRO-256",
+			"model": "iPhone 17 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 34000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange"
+			],
+			"stock": 11,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PRO-512",
+			"model": "iPhone 17 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 40000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange",
+				"Deep Blue"
+			],
+			"stock": 2,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PRO-1024",
+			"model": "iPhone 17 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 1024,
+			"price_vnd": 46000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange"
+			],
+			"stock": 2,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PROMAX-256",
+			"model": "iPhone 17 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 37000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange"
+			],
+			"stock": 6,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PROMAX-512",
+			"model": "iPhone 17 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 43000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange",
+				"Deep Blue"
+			],
+			"stock": 4,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PROMAX-1024",
+			"model": "iPhone 17 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 1024,
+			"price_vnd": 49000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange"
+			],
+			"stock": 11,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17PROMAX-2048",
+			"model": "iPhone 17 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 2048,
+			"price_vnd": 59000000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange",
+				"Deep Blue"
+			],
+			"stock": 10,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17E-256",
+			"model": "iPhone 17e",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 16500000,
+			"colors_available": [
+				"Black",
+				"White"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-17E-512",
+			"model": "iPhone 17e",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 21500000,
+			"colors_available": [
+				"Black",
+				"White"
+			],
+			"stock": 7,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PRO-256",
+			"model": "iPhone 18 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 36900000,
+			"colors_available": [
+				"Black",
+				"Silver"
+			],
+			"stock": 10,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PRO-512",
+			"model": "iPhone 18 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 43000000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PRO-1024",
+			"model": "iPhone 18 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 1024,
+			"price_vnd": 49000000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"stock": 2,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PRO-2048",
+			"model": "iPhone 18 Pro",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 2048,
+			"price_vnd": 61000000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"stock": 5,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PROMAX-256",
+			"model": "iPhone 18 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 256,
+			"price_vnd": 40900000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier"
+			],
+			"stock": 12,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PROMAX-512",
+			"model": "iPhone 18 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 512,
+			"price_vnd": 47000000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"stock": 8,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PROMAX-1024",
+			"model": "iPhone 18 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 1024,
+			"price_vnd": 53000000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier"
+			],
+			"stock": 9,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-18PROMAX-2048",
+			"model": "iPhone 18 Pro Max",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": 2048,
+			"price_vnd": 65000000,
+			"colors_available": [
+				"Black",
+				"Silver",
+				"Glacier",
+				"Burgundy"
+			],
+			"stock": 9,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100
+		},
+		{
+			"sku": "N-DUO-TBD",
+			"model": "iPhone Duo",
+			"condition": "new",
+			"grade": null,
+			"storage_gb": null,
+			"price_vnd": 54900000,
+			"colors_available": [
+				"Night Sky",
+				"Star White"
+			],
+			"stock": 2,
+			"warranty_months": 12,
+			"warranty_type": "Chính hãng Apple 12 tháng",
+			"package": "Nguyên seal, fullbox",
+			"battery_health_pct": 100,
+			"note": "Dung lượng lưu trữ của iPhone Duo chưa xác minh được, cần cập nhật khi nhập hàng."
+		},
+		{
+			"sku": "U-11-64-A",
+			"model": "iPhone 11",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 64,
+			"price_vnd": 5200000,
+			"colors_available": [
+				"Green",
+				"Yellow"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 93
+		},
+		{
+			"sku": "U-11-64-B",
+			"model": "iPhone 11",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 64,
+			"price_vnd": 4850000,
+			"colors_available": [
+				"White"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 93
+		},
+		{
+			"sku": "U-11-64-C",
+			"model": "iPhone 11",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 64,
+			"price_vnd": 4400000,
+			"colors_available": [
+				"Green",
+				"Black"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 89
+		},
+		{
+			"sku": "U-11-128-A",
+			"model": "iPhone 11",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 5800000,
+			"colors_available": [
+				"Purple"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 96
+		},
+		{
+			"sku": "U-11-128-B",
+			"model": "iPhone 11",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 5400000,
+			"colors_available": [
+				"Green"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-11-128-C",
+			"model": "iPhone 11",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 4950000,
+			"colors_available": [
+				"Purple",
+				"(PRODUCT)RED"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 89
+		},
+		{
+			"sku": "U-SEG3-64-A",
+			"model": "iPhone SE (thế hệ 3)",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 64,
+			"price_vnd": 5500000,
+			"colors_available": [
+				"Starlight",
+				"(PRODUCT)RED"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 97
+		},
+		{
+			"sku": "U-SEG3-64-B",
+			"model": "iPhone SE (thế hệ 3)",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 64,
+			"price_vnd": 5100000,
+			"colors_available": [
+				"Midnight",
+				"(PRODUCT)RED"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-SEG3-64-C",
+			"model": "iPhone SE (thế hệ 3)",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 64,
+			"price_vnd": 4700000,
+			"colors_available": [
+				"Midnight"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 84
+		},
+		{
+			"sku": "U-12-128-A",
+			"model": "iPhone 12",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 7500000,
+			"colors_available": [
+				"(PRODUCT)RED",
+				"Green"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 95
+		},
+		{
+			"sku": "U-12-128-B",
+			"model": "iPhone 12",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 7000000,
+			"colors_available": [
+				"Green"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-12-128-C",
+			"model": "iPhone 12",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 6400000,
+			"colors_available": [
+				"Green"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 83
+		},
+		{
+			"sku": "U-12PRO-128-A",
+			"model": "iPhone 12 Pro",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 9500000,
+			"colors_available": [
+				"Silver",
+				"Gold"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 96
+		},
+		{
+			"sku": "U-12PRO-128-B",
+			"model": "iPhone 12 Pro",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 8850000,
+			"colors_available": [
+				"Pacific Blue",
+				"Graphite"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-12PRO-128-C",
+			"model": "iPhone 12 Pro",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 8100000,
+			"colors_available": [
+				"Gold",
+				"Graphite"
+			],
+			"stock": 3,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 88
+		},
+		{
+			"sku": "U-12PROMAX-128-A",
+			"model": "iPhone 12 Pro Max",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 11500000,
+			"colors_available": [
+				"Pacific Blue",
+				"Silver"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 96
+		},
+		{
+			"sku": "U-12PROMAX-128-B",
+			"model": "iPhone 12 Pro Max",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 10700000,
+			"colors_available": [
+				"Silver"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-12PROMAX-128-C",
+			"model": "iPhone 12 Pro Max",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 9800000,
+			"colors_available": [
+				"Silver"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 83
+		},
+		{
+			"sku": "U-13-128-A",
+			"model": "iPhone 13",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 9800000,
+			"colors_available": [
+				"Starlight"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-13-128-B",
+			"model": "iPhone 13",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 9100000,
+			"colors_available": [
+				"Midnight",
+				"Pink"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 91
+		},
+		{
+			"sku": "U-13-128-C",
+			"model": "iPhone 13",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 8350000,
+			"colors_available": [
+				"(PRODUCT)RED",
+				"Green (2022)"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 82
+		},
+		{
+			"sku": "U-13PRO-128-A",
+			"model": "iPhone 13 Pro",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 13000000,
+			"colors_available": [
+				"Sierra Blue"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 98
+		},
+		{
+			"sku": "U-13PRO-128-B",
+			"model": "iPhone 13 Pro",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 12100000,
+			"colors_available": [
+				"Sierra Blue",
+				"Alpine Green (2022)"
+			],
+			"stock": 3,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 86
+		},
+		{
+			"sku": "U-13PRO-128-C",
+			"model": "iPhone 13 Pro",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 11050000,
+			"colors_available": [
+				"Sierra Blue",
+				"Graphite"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 81
+		},
+		{
+			"sku": "U-13PROMAX-128-A",
+			"model": "iPhone 13 Pro Max",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 15200000,
+			"colors_available": [
+				"Sierra Blue"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 91
+		},
+		{
+			"sku": "U-13PROMAX-128-B",
+			"model": "iPhone 13 Pro Max",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 14150000,
+			"colors_available": [
+				"Alpine Green (2022)",
+				"Graphite"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 85
+		},
+		{
+			"sku": "U-13PROMAX-128-C",
+			"model": "iPhone 13 Pro Max",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 12900000,
+			"colors_available": [
+				"Alpine Green (2022)"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 85
+		},
+		{
+			"sku": "U-14-128-A",
+			"model": "iPhone 14",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 11500000,
+			"colors_available": [
+				"Blue"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 99
+		},
+		{
+			"sku": "U-14-128-B",
+			"model": "iPhone 14",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 10700000,
+			"colors_available": [
+				"Purple",
+				"Midnight"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 94
+		},
+		{
+			"sku": "U-14-128-C",
+			"model": "iPhone 14",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 9800000,
+			"colors_available": [
+				"Starlight",
+				"Blue"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-14PLUS-128-A",
+			"model": "iPhone 14 Plus",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 12500000,
+			"colors_available": [
+				"Starlight",
+				"Yellow (2023)"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 91
+		},
+		{
+			"sku": "U-14PLUS-128-B",
+			"model": "iPhone 14 Plus",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 11600000,
+			"colors_available": [
+				"Blue"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 90
+		},
+		{
+			"sku": "U-14PLUS-128-C",
+			"model": "iPhone 14 Plus",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 10600000,
+			"colors_available": [
+				"Starlight",
+				"Purple"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 80
+		},
+		{
+			"sku": "U-14PRO-128-A",
+			"model": "iPhone 14 Pro",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 15500000,
+			"colors_available": [
+				"Gold"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 98
+		},
+		{
+			"sku": "U-14PRO-128-B",
+			"model": "iPhone 14 Pro",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 14400000,
+			"colors_available": [
+				"Gold"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 86
+		},
+		{
+			"sku": "U-14PRO-128-C",
+			"model": "iPhone 14 Pro",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 13200000,
+			"colors_available": [
+				"Gold",
+				"Space Black"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 83
+		},
+		{
+			"sku": "U-14PROMAX-128-A",
+			"model": "iPhone 14 Pro Max",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 18000000,
+			"colors_available": [
+				"Silver",
+				"Gold"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 93
+		},
+		{
+			"sku": "U-14PROMAX-128-B",
+			"model": "iPhone 14 Pro Max",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 16750000,
+			"colors_available": [
+				"Silver",
+				"Space Black"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-14PROMAX-128-C",
+			"model": "iPhone 14 Pro Max",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 15300000,
+			"colors_available": [
+				"Space Black",
+				"Deep Purple"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-15-128-A",
+			"model": "iPhone 15",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 13500000,
+			"colors_available": [
+				"Yellow",
+				"Green"
+			],
+			"stock": 3,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 95
+		},
+		{
+			"sku": "U-15-128-B",
+			"model": "iPhone 15",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 12550000,
+			"colors_available": [
+				"Pink",
+				"Yellow"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 88
+		},
+		{
+			"sku": "U-15-128-C",
+			"model": "iPhone 15",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 11500000,
+			"colors_available": [
+				"Yellow",
+				"Green"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-15PLUS-128-A",
+			"model": "iPhone 15 Plus",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 15000000,
+			"colors_available": [
+				"Blue"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 95
+		},
+		{
+			"sku": "U-15PLUS-128-B",
+			"model": "iPhone 15 Plus",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 13950000,
+			"colors_available": [
+				"Pink"
+			],
+			"stock": 3,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 88
+		},
+		{
+			"sku": "U-15PLUS-128-C",
+			"model": "iPhone 15 Plus",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 12750000,
+			"colors_available": [
+				"Yellow",
+				"Blue"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 85
+		},
+		{
+			"sku": "U-15PRO-128-A",
+			"model": "iPhone 15 Pro",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 18500000,
+			"colors_available": [
+				"Black Titanium"
+			],
+			"stock": 3,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 96
+		},
+		{
+			"sku": "U-15PRO-128-B",
+			"model": "iPhone 15 Pro",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 17200000,
+			"colors_available": [
+				"Blue Titanium"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-15PRO-128-C",
+			"model": "iPhone 15 Pro",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 15700000,
+			"colors_available": [
+				"Blue Titanium"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-15PROMAX-256-A",
+			"model": "iPhone 15 Pro Max",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 256,
+			"price_vnd": 22500000,
+			"colors_available": [
+				"Black Titanium"
+			],
+			"stock": 5,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 95
+		},
+		{
+			"sku": "U-15PROMAX-256-B",
+			"model": "iPhone 15 Pro Max",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 256,
+			"price_vnd": 20900000,
+			"colors_available": [
+				"Blue Titanium"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 85
+		},
+		{
+			"sku": "U-15PROMAX-256-C",
+			"model": "iPhone 15 Pro Max",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 256,
+			"price_vnd": 19100000,
+			"colors_available": [
+				"Blue Titanium"
+			],
+			"stock": 3,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 83
+		},
+		{
+			"sku": "U-16-128-A",
+			"model": "iPhone 16",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 16500000,
+			"colors_available": [
+				"Ultramarine"
+			],
+			"stock": 2,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 93
+		},
+		{
+			"sku": "U-16-128-B",
+			"model": "iPhone 16",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 15350000,
+			"colors_available": [
+				"Black",
+				"Teal"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 90
+		},
+		{
+			"sku": "U-16-128-C",
+			"model": "iPhone 16",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 14000000,
+			"colors_available": [
+				"Black",
+				"White"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 80
+		},
+		{
+			"sku": "U-16PRO-128-A",
+			"model": "iPhone 16 Pro",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 128,
+			"price_vnd": 21500000,
+			"colors_available": [
+				"Desert Titanium",
+				"Natural Titanium"
+			],
+			"stock": 4,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 98
+		},
+		{
+			"sku": "U-16PRO-128-B",
+			"model": "iPhone 16 Pro",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 128,
+			"price_vnd": 20000000,
+			"colors_available": [
+				"White Titanium",
+				"Natural Titanium"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 93
+		},
+		{
+			"sku": "U-16PRO-128-C",
+			"model": "iPhone 16 Pro",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 128,
+			"price_vnd": 18300000,
+			"colors_available": [
+				"Desert Titanium"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 89
+		},
+		{
+			"sku": "U-16PROMAX-256-A",
+			"model": "iPhone 16 Pro Max",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 256,
+			"price_vnd": 26000000,
+			"colors_available": [
+				"White Titanium"
+			],
+			"stock": 1,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-16PROMAX-256-B",
+			"model": "iPhone 16 Pro Max",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 256,
+			"price_vnd": 24200000,
+			"colors_available": [
+				"Black Titanium",
+				"Natural Titanium"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 90
+		},
+		{
+			"sku": "U-16PROMAX-256-C",
+			"model": "iPhone 16 Pro Max",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 256,
+			"price_vnd": 22100000,
+			"colors_available": [
+				"Black Titanium",
+				"Natural Titanium"
+			],
+			"stock": 0,
+			"warranty_months": 6,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 83
+		},
+		{
+			"sku": "U-17-256-A",
+			"model": "iPhone 17",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 256,
+			"price_vnd": 21500000,
+			"colors_available": [
+				"Mist Blue"
+			],
+			"stock": 0,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 91
+		},
+		{
+			"sku": "U-17-256-B",
+			"model": "iPhone 17",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 256,
+			"price_vnd": 20000000,
+			"colors_available": [
+				"Lavender",
+				"Black"
+			],
+			"stock": 0,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 92
+		},
+		{
+			"sku": "U-17-256-C",
+			"model": "iPhone 17",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 256,
+			"price_vnd": 18300000,
+			"colors_available": [
+				"Lavender",
+				"White"
+			],
+			"stock": 5,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 84
+		},
+		{
+			"sku": "U-17PRO-256-A",
+			"model": "iPhone 17 Pro",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 256,
+			"price_vnd": 30000000,
+			"colors_available": [
+				"Deep Blue",
+				"Cosmic Orange"
+			],
+			"stock": 4,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 93
+		},
+		{
+			"sku": "U-17PRO-256-B",
+			"model": "iPhone 17 Pro",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 256,
+			"price_vnd": 27900000,
+			"colors_available": [
+				"Deep Blue",
+				"Silver"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 87
+		},
+		{
+			"sku": "U-17PRO-256-C",
+			"model": "iPhone 17 Pro",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 256,
+			"price_vnd": 25500000,
+			"colors_available": [
+				"Silver",
+				"Cosmic Orange"
+			],
+			"stock": 3,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 85
+		},
+		{
+			"sku": "U-17PROMAX-256-A",
+			"model": "iPhone 17 Pro Max",
+			"condition": "used",
+			"grade": "A",
+			"storage_gb": 256,
+			"price_vnd": 33000000,
+			"colors_available": [
+				"Deep Blue"
+			],
+			"stock": 1,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc + hộp",
+			"battery_health_pct": 96
+		},
+		{
+			"sku": "U-17PROMAX-256-B",
+			"model": "iPhone 17 Pro Max",
+			"condition": "used",
+			"grade": "B",
+			"storage_gb": 256,
+			"price_vnd": 30700000,
+			"colors_available": [
+				"Silver"
+			],
+			"stock": 5,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 89
+		},
+		{
+			"sku": "U-17PROMAX-256-C",
+			"model": "iPhone 17 Pro Max",
+			"condition": "used",
+			"grade": "C",
+			"storage_gb": 256,
+			"price_vnd": 28050000,
+			"colors_available": [
+				"Silver"
+			],
+			"stock": 5,
+			"warranty_months": 12,
+			"warranty_type": "Bảo hành cửa hàng",
+			"package": "Máy + cáp sạc",
+			"battery_health_pct": 90
+		}
+	]
+}

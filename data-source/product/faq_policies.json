@@ -1,0 +1,404 @@
+{
+	"meta": {
+		"note": "MẪU CHÍNH SÁCH: các con số và điều khoản bên dưới là gợi ý phổ biến, cần sửa theo chính sách thực tế của cửa hàng. Các biến {{...}} cần thay bằng thông tin thật.",
+		"placeholders": [
+			"{{STORE_NAME}}",
+			"{{HOTLINE}}",
+			"{{ADDRESS}}",
+			"{{OPEN_HOURS}}",
+			"{{WEBSITE}}"
+		]
+	},
+	"policies": {
+		"warranty": {
+			"new": "Bảo hành chính hãng Apple 12 tháng, đổi mới trong 30 ngày nếu lỗi nhà sản xuất (cần xác minh theo chính sách cửa hàng).",
+			"used": "Bảo hành cửa hàng 6 tháng (máy đời 17 trở lên 12 tháng), 1 đổi 1 trong 30 ngày nếu lỗi phần cứng từ nhà sản xuất.",
+			"exclusions": [
+				"Rơi vỡ, vào nước",
+				"Tự ý sửa chữa ở nơi khác",
+				"Mất tem hoặc seal bảo hành"
+			]
+		},
+		"return_exchange": {
+			"new": "Đổi trả trong 7 ngày nếu lỗi nhà sản xuất, máy giữ nguyên hộp, phụ kiện, hóa đơn.",
+			"used": "Đổi trả trong 7 ngày nếu máy không đúng mô tả (phí đổi theo chính sách), hoàn tiền nếu không có máy tương đương.",
+			"non_refundable": [
+				"Máy đã kích hoạt iCloud cá nhân và không hoàn lại theo yêu cầu cá nhân (mới)",
+				"Máy bị rơi, vỡ, vào nước sau khi mua"
+			]
+		},
+		"installment": {
+			"options": [
+				"Trả góp 0% qua thẻ tín dụng (kỳ hạn 3, 6, 9, 12 tháng)",
+				"Trả góp qua công ty tài chính (cần CCCD, có thể yêu cầu trả trước 20-50%)"
+			],
+			"required_documents": [
+				"CCCD",
+				"Giấy tờ chứng minh thu nhập hoặc bằng lái xe (tùy công ty tài chính)"
+			],
+			"note": "Lãi suất và điều kiện theo từng đối tác, tư vấn viên cần xác nhận."
+		},
+		"trade_in": {
+			"process": [
+				"Khách mang máy đến hoặc gửi ảnh để báo giá sơ bộ",
+				"Nhân viên kiểm tra IMEI, iCloud, màn hình, pin, camera, loa, Face ID",
+				"Chốt giá thu và trừ vào giá máy mới"
+			],
+			"deductions": [
+				"Màn vỡ, ám, ố",
+				"Pin dưới 80%",
+				"Đã thay linh kiện không chính hãng",
+				"Còn khóa iCloud, không thu"
+			],
+			"required": [
+				"Mang theo CCCD",
+				"Đăng xuất iCloud trước khi giao máy"
+			]
+		},
+		"used_condition_policy": {
+			"grades": {
+				"A": "Like new 99%",
+				"B": "Đẹp 95-98%",
+				"C": "Cũ 90-95%"
+			},
+			"commitments": [
+				"Công khai % pin, tình trạng linh kiện",
+				"Cho khách kiểm tra IMEI trên website Apple",
+				"Máy không khóa iCloud, không khóa mạng (nếu máy quốc tế cần ghi rõ)"
+			]
+		}
+	},
+	"faq": [
+		{
+			"id": "faq_001",
+			"category": "mua_hang",
+			"questions": [
+				"Cửa hàng ở đâu?",
+				"Giờ mở cửa?"
+			],
+			"answer": "{{STORE_NAME}} tại {{ADDRESS}}, mở cửa {{OPEN_HOURS}}. Hotline {{HOTLINE}}.",
+			"keywords": [
+				"địa chỉ",
+				"giờ mở cửa"
+			],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_002",
+			"category": "mua_hang",
+			"questions": [
+				"Mua online được không?",
+				"Có giao hàng không?"
+			],
+			"answer": "Có. Bạn có thể đặt qua {{WEBSITE}} hoặc hotline, nhận hàng tận nơi, kiểm tra máy khi nhận (theo chính sách cửa hàng).",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_003",
+			"category": "mua_hang",
+			"questions": [
+				"Cần chuẩn bị gì khi mua máy?"
+			],
+			"answer": "Bạn mang CCCD (nếu trả góp). Mua trực tiếp có thể thanh toán tiền mặt, chuyển khoản hoặc quẹt thẻ.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_004",
+			"category": "mua_hang",
+			"questions": [
+				"Giá đã gồm VAT chưa?",
+				"Có xuất hóa đơn không?"
+			],
+			"answer": "Giá niêm yết đã gồm VAT. Cửa hàng xuất hóa đơn khi khách yêu cầu (cần xác nhận với nhân viên).",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_005",
+			"category": "bao_hanh",
+			"questions": [
+				"Máy mới bảo hành bao lâu?"
+			],
+			"answer": "Máy mới chính hãng bảo hành 12 tháng theo Apple.",
+			"keywords": [
+				"bảo hành"
+			],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_006",
+			"category": "bao_hanh",
+			"questions": [
+				"Máy cũ có bảo hành không?"
+			],
+			"answer": "Có. Máy cũ bảo hành tại cửa hàng 6 tháng, một số máy đời mới 12 tháng. Chi tiết tùy máy.",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_007",
+			"category": "bao_hanh",
+			"questions": [
+				"Bảo hành không áp dụng khi nào?"
+			],
+			"answer": "Không áp dụng khi máy rơi, vỡ, vào nước, tự ý sửa chữa hoặc mất tem.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_008",
+			"category": "bao_hanh",
+			"questions": [
+				"Bảo hành ở đâu?"
+			],
+			"answer": "Bạn mang máy đến {{STORE_NAME}} hoặc trung tâm bảo hành ủy quyền Apple (với máy chính hãng).",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_009",
+			"category": "doi_tra",
+			"questions": [
+				"Mua rồi có đổi trả được không?"
+			],
+			"answer": "Có thể đổi trả trong 7 ngày nếu lỗi nhà sản xuất, máy còn nguyên hộp, phụ kiện và hóa đơn.",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_010",
+			"category": "doi_tra",
+			"questions": [
+				"Máy cũ không đúng mô tả thì sao?"
+			],
+			"answer": "Bạn có thể đổi hoặc hoàn tiền trong 7 ngày, theo chính sách cửa hàng.",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_011",
+			"category": "tra_gop",
+			"questions": [
+				"Trả góp thế nào?",
+				"Có trả góp 0% không?"
+			],
+			"answer": "Có trả góp 0% qua thẻ tín dụng (3, 6, 9, 12 tháng) và qua công ty tài chính. Điều kiện tùy đối tác.",
+			"keywords": [
+				"trả góp"
+			],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_012",
+			"category": "tra_gop",
+			"questions": [
+				"Trả góp cần giấy tờ gì?"
+			],
+			"answer": "Thường cần CCCD và có thể thêm giấy tờ thu nhập hoặc bằng lái xe.",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_013",
+			"category": "tra_gop",
+			"questions": [
+				"Trả trước bao nhiêu?"
+			],
+			"answer": "Trả trước từ 0% đến 50% tùy công ty tài chính. Nhân viên sẽ báo cụ thể sau khi duyệt hồ sơ.",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_014",
+			"category": "tra_gop",
+			"questions": [
+				"Trả góp máy cũ được không?"
+			],
+			"answer": "Có thể, tùy chương trình của đối tác tài chính.",
+			"keywords": [],
+			"requires_human_confirmation": true
+		},
+		{
+			"id": "faq_015",
+			"category": "thu_cu_doi_moi",
+			"questions": [
+				"Thu cũ đổi mới thế nào?"
+			],
+			"answer": "Bạn mang máy đến kiểm tra, cửa hàng báo giá thu, trừ vào giá máy mới.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_016",
+			"category": "thu_cu_doi_moi",
+			"questions": [
+				"Máy cũ bị vỡ màn có thu không?"
+			],
+			"answer": "Có thu, giá sẽ bị trừ tùy tình trạng.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_017",
+			"category": "thu_cu_doi_moi",
+			"questions": [
+				"Cần chuẩn bị gì trước khi bán máy cũ?"
+			],
+			"answer": "Sao lưu dữ liệu, đăng xuất iCloud, xóa dữ liệu máy, mang CCCD.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_018",
+			"category": "may_cu",
+			"questions": [
+				"Máy cũ like new là gì?"
+			],
+			"answer": "Máy đã qua sử dụng nhưng còn đẹp khoảng 99%, ít hoặc không xước. Tư vấn viên sẽ nêu rõ pin và tình trạng.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_019",
+			"category": "may_cu",
+			"questions": [
+				"Máy cũ có bị khóa iCloud không?"
+			],
+			"answer": "Cửa hàng chỉ bán máy đã đăng xuất iCloud, không khóa.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_020",
+			"category": "may_cu",
+			"questions": [
+				"Máy cũ có thay linh kiện không?"
+			],
+			"answer": "Máy được ghi rõ nếu có thay linh kiện. Bạn có thể xem phiếu kiểm tra.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_021",
+			"category": "may_cu",
+			"questions": [
+				"Pin máy cũ còn bao nhiêu?"
+			],
+			"answer": "Mỗi máy ghi rõ phần trăm pin (Like new thường từ 90%).",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_022",
+			"category": "may_cu",
+			"questions": [
+				"Máy cũ có hộp, phụ kiện không?"
+			],
+			"answer": "Tùy máy, thường có cáp sạc, hộp với máy Like new.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_023",
+			"category": "chinh_hang",
+			"questions": [
+				"Cách kiểm tra IMEI?"
+			],
+			"answer": "Bạn vào Cài đặt > Cài đặt chung > Giới thiệu để xem IMEI, hoặc nhập trên trang kiểm tra của Apple.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_024",
+			"category": "chinh_hang",
+			"questions": [
+				"Máy VN/A, LL/A, ZA/A khác gì?"
+			],
+			"answer": "Đó là ký hiệu thị trường (VN/A là bản Việt Nam). Khác nhau về bảo hành và băng tần.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_025",
+			"category": "ky_thuat",
+			"questions": [
+				"iPhone dùng eSIM được không?"
+			],
+			"answer": "Hầu hết iPhone từ XS trở lên hỗ trợ eSIM. iPhone Air chỉ dùng eSIM.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_026",
+			"category": "ky_thuat",
+			"questions": [
+				"Pin bao nhiêu % thì nên thay?"
+			],
+			"answer": "Từ dưới 80% bạn có thể cân nhắc thay pin.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_027",
+			"category": "ky_thuat",
+			"questions": [
+				"iPhone có chống nước không?"
+			],
+			"answer": "Từ iPhone 8 có chuẩn IP67, các đời mới IP68. Bảo hành không bao gồm vào nước.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_028",
+			"category": "ky_thuat",
+			"questions": [
+				"Dung lượng bao nhiêu là đủ?"
+			],
+			"answer": "128GB cho nhu cầu nhẹ, 256GB cho đa số người dùng, 512GB trở lên nếu quay video nhiều.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_029",
+			"category": "ky_thuat",
+			"questions": [
+				"Hỗ trợ iOS mới tới khi nào?"
+			],
+			"answer": "Apple thường hỗ trợ khoảng 5-6 năm. Đời càng mới càng được hỗ trợ lâu.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_030",
+			"category": "ky_thuat",
+			"questions": [
+				"iPhone nào hỗ trợ Apple Intelligence?"
+			],
+			"answer": "iPhone 15 Pro, 15 Pro Max và các dòng iPhone 16 trở lên.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_031",
+			"category": "sau_ban",
+			"questions": [
+				"Mua kính, ốp ở đâu?"
+			],
+			"answer": "Cửa hàng có bán phụ kiện, nhân viên có thể dán kính miễn phí khi mua máy (cần xác nhận).",
+			"keywords": [],
+			"requires_human_confirmation": false
+		},
+		{
+			"id": "faq_032",
+			"category": "sau_ban",
+			"questions": [
+				"Có hỗ trợ chuyển dữ liệu không?"
+			],
+			"answer": "Có, nhân viên hỗ trợ chuyển danh bạ, ảnh, ứng dụng từ máy cũ.",
+			"keywords": [],
+			"requires_human_confirmation": false
+		}
+	]
+}

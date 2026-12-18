@@ -1,0 +1,974 @@
+{
+	"meta": {
+		"purpose": "Kịch bản tư vấn theo nhu cầu và lý do mua, dùng để chatbot hỏi đúng câu và gợi ý đúng máy.",
+		"note": "DỮ LIỆU MẪU: giá và số lượng chỉ để thử nghiệm, cần thay bằng giá và tồn kho thực tế của cửa hàng.",
+		"usage": "Chatbot nhận diện tình huống qua customer_signals, hỏi clarifying_questions, rồi lọc inventory_pricing.json theo budget, chỉ gợi ý máy còn hàng.",
+		"total": 16
+	},
+	"scenarios": [
+		{
+			"id": "first_phone_kid",
+			"title": "Mua iPhone đầu tiên cho con / học sinh",
+			"customer_signals": [
+				"mua cho con",
+				"con học lớp",
+				"điện thoại cho bé",
+				"học sinh"
+			],
+			"clarifying_questions": [
+				"Con bao nhiêu tuổi và dùng chủ yếu để học online, nhắn tin hay chơi game?",
+				"Ngân sách tối đa là bao nhiêu?",
+				"Có cần quản lý thời gian sử dụng (Screen Time) không?"
+			],
+			"tiers": [
+				{
+					"budget": "Dưới 8 triệu",
+					"min_vnd": 0,
+					"max_vnd": 8000000,
+					"recommendations": [
+						{
+							"model": "iPhone 11",
+							"condition": "used",
+							"reason": "Chạy mượt các app học tập, còn nhận bản iOS mới, giá mềm nếu lỡ làm rơi hỏng.",
+							"price_from_vnd": 4400000
+						},
+						{
+							"model": "iPhone SE (thế hệ 3)",
+							"condition": "used",
+							"reason": "Nhỏ gọn, có Touch ID, dễ cầm cho tay nhỏ.",
+							"price_from_vnd": 4700000
+						}
+					]
+				},
+				{
+					"budget": "8 - 15 triệu",
+					"min_vnd": 8000000,
+					"max_vnd": 15000000,
+					"recommendations": [
+						{
+							"model": "iPhone 13",
+							"condition": "used",
+							"reason": "Camera tốt, pin ổn, hỗ trợ 5G, cân bằng giá và hiệu năng.",
+							"price_from_vnd": 8350000
+						},
+						{
+							"model": "iPhone 14",
+							"condition": "used",
+							"reason": "Ít lỗi vặt, bán lại dễ khi con muốn đổi máy.",
+							"price_from_vnd": 9800000
+						}
+					]
+				},
+				{
+					"budget": "Trên 15 triệu",
+					"min_vnd": 15000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 16e",
+							"condition": "new",
+							"reason": "Máy mới bảo hành chính hãng, USB-C, dùng được nhiều năm.",
+							"price_from_vnd": 13900000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Có Screen Time và Chia sẻ trong gia đình để phụ huynh kiểm soát",
+				"Máy cũ giảm áp lực tiền bạc nếu trẻ làm rơi hoặc đánh mất"
+			],
+			"cautions": [
+				"Không khuyên mua dòng Pro Max cho trẻ nhỏ: nặng, đắt, dễ hỏng khi rơi",
+				"Nên tư vấn mua ốp lưng và kính cường lực"
+			],
+			"upsell_ideas": [
+				"Ốp chống sốc",
+				"Kính cường lực",
+				"Gói bảo hành rơi vỡ"
+			]
+		},
+		{
+			"id": "gift_parents",
+			"title": "Mua tặng bố mẹ / người lớn tuổi",
+			"customer_signals": [
+				"mua cho bố mẹ",
+				"tặng ông bà",
+				"người lớn tuổi",
+				"chữ to",
+				"dễ dùng"
+			],
+			"clarifying_questions": [
+				"Bố mẹ có quen dùng iPhone chưa hay mới chuyển từ máy phím/Android?",
+				"Có hay chụp ảnh, gọi video với con cháu không?",
+				"Ngân sách dự kiến?"
+			],
+			"tiers": [
+				{
+					"budget": "Dưới 10 triệu",
+					"min_vnd": 0,
+					"max_vnd": 10000000,
+					"recommendations": [
+						{
+							"model": "iPhone SE (thế hệ 3)",
+							"condition": "used",
+							"reason": "Có nút Home và Touch ID, rất dễ dùng, màn nhỏ vừa tay.",
+							"price_from_vnd": 4700000
+						},
+						{
+							"model": "iPhone 12",
+							"condition": "used",
+							"reason": "Màn OLED sáng đẹp, gọi video rõ.",
+							"price_from_vnd": 6400000
+						}
+					]
+				},
+				{
+					"budget": "10 - 22 triệu",
+					"min_vnd": 10000000,
+					"max_vnd": 22000000,
+					"recommendations": [
+						{
+							"model": "iPhone 14 Plus",
+							"condition": "used",
+							"reason": "Màn hình 6.7 inch lớn, chữ dễ đọc, pin lâu.",
+							"price_from_vnd": 10600000
+						},
+						{
+							"model": "iPhone 16 Plus",
+							"condition": "new",
+							"reason": "Máy mới, màn lớn, pin tốt, bảo hành chính hãng.",
+							"price_from_vnd": 22500000
+						}
+					]
+				},
+				{
+					"budget": "Trên 22 triệu",
+					"min_vnd": 22000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 17",
+							"condition": "new",
+							"reason": "Màn 6.3 inch 120Hz, camera tốt, 256GB đủ dùng nhiều năm.",
+							"price_from_vnd": 24500000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Màn hình lớn và pin lâu phù hợp người lớn tuổi",
+				"Có thể hỗ trợ cài sẵn Zalo, ngân hàng, chỉnh cỡ chữ cho bố mẹ"
+			],
+			"cautions": [
+				"Máy dùng Face ID có thể khó với một số người lớn tuổi, máy SE dùng Touch ID dễ hơn",
+				"Hướng dẫn kỹ cách dùng, đặt mật khẩu dễ nhớ"
+			],
+			"upsell_ideas": [
+				"Hỗ trợ chuyển danh bạ",
+				"Sạc không dây MagSafe"
+			]
+		},
+		{
+			"id": "student_budget",
+			"title": "Sinh viên, ngân sách hạn chế",
+			"customer_signals": [
+				"sinh viên",
+				"ít tiền",
+				"rẻ nhất",
+				"tầm 5 triệu",
+				"dưới 10 triệu"
+			],
+			"clarifying_questions": [
+				"Ngân sách tối đa bao nhiêu và có muốn trả góp không?",
+				"Ưu tiên pin, camera hay chơi game?"
+			],
+			"tiers": [
+				{
+					"budget": "Dưới 7 triệu",
+					"min_vnd": 0,
+					"max_vnd": 7000000,
+					"recommendations": [
+						{
+							"model": "iPhone 11",
+							"condition": "used",
+							"reason": "Giá rẻ nhất vẫn dùng ổn, camera đôi, pin khá.",
+							"price_from_vnd": 4400000
+						},
+						{
+							"model": "iPhone SE (thế hệ 3)",
+							"condition": "used",
+							"reason": "Chip A15, chạy nhanh, nhỏ gọn.",
+							"price_from_vnd": 4700000
+						}
+					]
+				},
+				{
+					"budget": "7 - 12 triệu",
+					"min_vnd": 7000000,
+					"max_vnd": 12000000,
+					"recommendations": [
+						{
+							"model": "iPhone 12",
+							"condition": "used",
+							"reason": "Màn OLED, 5G, MagSafe.",
+							"price_from_vnd": 6400000
+						},
+						{
+							"model": "iPhone 13",
+							"condition": "used",
+							"reason": "Pin và camera cải thiện rõ so với 12.",
+							"price_from_vnd": 8350000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Máy cũ like new giá chỉ bằng một phần máy mới, vẫn nhận iOS mới",
+				"Bán lại giữ giá tốt hơn nhiều máy Android cùng tầm"
+			],
+			"cautions": [
+				"Với máy cũ phải kiểm tra pin trên 85% và iCloud sạch",
+				"Máy đời 11 trở xuống sẽ sớm hết hỗ trợ bản iOS mới nhất, nên cân nhắc đời 12 trở lên"
+			],
+			"upsell_ideas": [
+				"Củ sạc nhanh",
+				"Ốp lưng"
+			]
+		},
+		{
+			"id": "office_daily",
+			"title": "Nhân viên văn phòng, dùng hằng ngày",
+			"customer_signals": [
+				"đi làm",
+				"văn phòng",
+				"nhắn tin gọi điện",
+				"dùng cơ bản",
+				"dùng ổn định"
+			],
+			"clarifying_questions": [
+				"Có hay họp video hoặc chụp tài liệu không?",
+				"Ngân sách và có tính đổi máy sau 3 năm không?"
+			],
+			"tiers": [
+				{
+					"budget": "10 - 16 triệu",
+					"min_vnd": 10000000,
+					"max_vnd": 16000000,
+					"recommendations": [
+						{
+							"model": "iPhone 13",
+							"condition": "used",
+							"reason": "Đủ nhanh, pin ổn, giá hợp lý.",
+							"price_from_vnd": 8350000
+						},
+						{
+							"model": "iPhone 14",
+							"condition": "used",
+							"reason": "Camera selfie tự lấy nét, pin tốt hơn 13.",
+							"price_from_vnd": 9800000
+						},
+						{
+							"model": "iPhone 15",
+							"condition": "used",
+							"reason": "Có USB-C, Dynamic Island, camera 48MP.",
+							"price_from_vnd": 11500000
+						}
+					]
+				},
+				{
+					"budget": "16 - 26 triệu",
+					"min_vnd": 16000000,
+					"max_vnd": 26000000,
+					"recommendations": [
+						{
+							"model": "iPhone 16",
+							"condition": "new",
+							"reason": "Camera Control, Apple Intelligence, 8GB RAM.",
+							"price_from_vnd": 19500000
+						},
+						{
+							"model": "iPhone 17",
+							"condition": "new",
+							"reason": "Màn 120Hz, camera trước 18MP Center Stage, bản base 256GB.",
+							"price_from_vnd": 24500000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"USB-C từ iPhone 15 trở lên, dùng chung cáp với laptop, tai nghe",
+				"Apple Intelligence trên iPhone 16 trở lên hỗ trợ tóm tắt, viết lại văn bản"
+			],
+			"cautions": [
+				"Nếu chỉ nhắn tin, gọi điện thì không cần mua Pro",
+				"Kiểm tra Apple Intelligence có hỗ trợ ngôn ngữ tiếng Việt chưa trước khi nhấn mạnh tính năng này"
+			],
+			"upsell_ideas": [
+				"Củ sạc 30W",
+				"AirPods"
+			]
+		},
+		{
+			"id": "photography",
+			"title": "Ưu tiên chụp ảnh, quay phim",
+			"customer_signals": [
+				"chụp ảnh đẹp",
+				"camera",
+				"quay video",
+				"zoom",
+				"chụp đêm"
+			],
+			"clarifying_questions": [
+				"Chụp chủ yếu chân dung, du lịch, phong cảnh hay sự kiện từ xa (cần zoom)?",
+				"Có cần quay video chuyên nghiệp (Log, ProRes) không?",
+				"Ngân sách?"
+			],
+			"tiers": [
+				{
+					"budget": "15 - 24 triệu",
+					"min_vnd": 15000000,
+					"max_vnd": 24000000,
+					"recommendations": [
+						{
+							"model": "iPhone 14 Pro",
+							"condition": "used",
+							"reason": "Camera chính 48MP, zoom 3x, Always-On.",
+							"price_from_vnd": 13200000
+						},
+						{
+							"model": "iPhone 15 Pro",
+							"condition": "used",
+							"reason": "Camera 48MP, titan, USB-C, ProRAW.",
+							"price_from_vnd": 15700000
+						}
+					]
+				},
+				{
+					"budget": "24 - 36 triệu",
+					"min_vnd": 24000000,
+					"max_vnd": 36000000,
+					"recommendations": [
+						{
+							"model": "iPhone 16 Pro",
+							"condition": "new",
+							"reason": "Camera 48MP kép, zoom 5x, 4K 120fps.",
+							"price_from_vnd": 25500000
+						},
+						{
+							"model": "iPhone 17 Pro",
+							"condition": "new",
+							"reason": "3 camera 48MP, zoom quang học 8x.",
+							"price_from_vnd": 34000000
+						}
+					]
+				},
+				{
+					"budget": "Trên 36 triệu",
+					"min_vnd": 36000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 18 Pro Max",
+							"condition": "new",
+							"reason": "3 camera 48MP, camera chính khẩu độ biến thiên, pin lớn.",
+							"price_from_vnd": 40900000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"iPhone 17 Pro, 18 Pro có tele 48MP, zoom quang học 8x",
+				"Từ dòng Pro hỗ trợ quay ProRes, Apple Log để hậu kỳ"
+			],
+			"cautions": [
+				"Nếu chỉ chụp ảnh chân dung thông thường, bản thường (iPhone 17) đã rất tốt",
+				"Camera tele chỉ có ở dòng Pro, không có ở iPhone 17 thường và iPhone Air"
+			],
+			"upsell_ideas": [
+				"Gimbal",
+				"Ống kính ngoài",
+				"Thẻ nhớ/ổ SSD (cho quay ProRes)"
+			]
+		},
+		{
+			"id": "gaming",
+			"title": "Chơi game nặng (PUBG, Genshin, Liên Quân)",
+			"customer_signals": [
+				"chơi game",
+				"pubg",
+				"genshin",
+				"fps cao",
+				"game nặng"
+			],
+			"clarifying_questions": [
+				"Chơi game gì và chơi bao lâu mỗi ngày?",
+				"Có quan tâm tản nhiệt và độ mượt 120Hz không?"
+			],
+			"tiers": [
+				{
+					"budget": "15 - 24 triệu",
+					"min_vnd": 15000000,
+					"max_vnd": 24000000,
+					"recommendations": [
+						{
+							"model": "iPhone 15 Pro",
+							"condition": "used",
+							"reason": "Chip A17 Pro, tản nhiệt tốt hơn, 120Hz.",
+							"price_from_vnd": 15700000
+						},
+						{
+							"model": "iPhone 14 Pro",
+							"condition": "used",
+							"reason": "A16, 120Hz, chơi mượt các game phổ biến.",
+							"price_from_vnd": 13200000
+						}
+					]
+				},
+				{
+					"budget": "Trên 24 triệu",
+					"min_vnd": 24000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 17 Pro",
+							"condition": "new",
+							"reason": "Chip A19 Pro, buồng hơi tản nhiệt, 12GB RAM.",
+							"price_from_vnd": 34000000
+						},
+						{
+							"model": "iPhone 17 Pro Max",
+							"condition": "new",
+							"reason": "Pin lớn nhất trong dòng 17, chơi game lâu.",
+							"price_from_vnd": 37000000
+						},
+						{
+							"model": "iPhone 18 Pro Max",
+							"condition": "new",
+							"reason": "Chip A20 Pro 2nm mới nhất, pin lớn.",
+							"price_from_vnd": 40900000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Dòng Pro có màn 120Hz ProMotion",
+				"iPhone 17 Pro, 18 Pro có buồng hơi giúp giảm nóng khi chơi lâu"
+			],
+			"cautions": [
+				"Bản không Pro dòng 13, 14 chỉ có 60Hz",
+				"Nên mua ốp tản nhiệt hoặc quạt nếu chơi game rất nặng"
+			],
+			"upsell_ideas": [
+				"Tay cầm chơi game",
+				"Củ sạc nhanh",
+				"Pin dự phòng MagSafe"
+			]
+		},
+		{
+			"id": "battery_life",
+			"title": "Cần pin trâu",
+			"customer_signals": [
+				"pin trâu",
+				"pin lâu",
+				"dùng cả ngày",
+				"hay đi xa",
+				"ít sạc"
+			],
+			"clarifying_questions": [
+				"Mỗi ngày dùng bao nhiêu giờ màn hình?",
+				"Có hay đi công tác, không tiện sạc không?"
+			],
+			"tiers": [
+				{
+					"budget": "15 - 25 triệu",
+					"min_vnd": 15000000,
+					"max_vnd": 25000000,
+					"recommendations": [
+						{
+							"model": "iPhone 15 Plus",
+							"condition": "used",
+							"reason": "Màn 6.7 inch, pin 4383 mAh.",
+							"price_from_vnd": 12750000
+						},
+						{
+							"model": "iPhone 16 Plus",
+							"condition": "new",
+							"reason": "Pin 4674 mAh, trong nhóm pin tốt nhất.",
+							"price_from_vnd": 22500000
+						}
+					]
+				},
+				{
+					"budget": "Trên 30 triệu",
+					"min_vnd": 30000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 17 Pro Max",
+							"condition": "new",
+							"reason": "Pin khoảng 5088 mAh, pin tốt nhất dòng 17.",
+							"price_from_vnd": 37000000
+						},
+						{
+							"model": "iPhone 18 Pro Max",
+							"condition": "new",
+							"reason": "Dùng thông thường theo Apple tới khoảng 29 giờ, video khoảng 43 giờ.",
+							"price_from_vnd": 40900000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Dòng Max/Plus luôn có pin lớn nhất trong từng thế hệ"
+			],
+			"cautions": [
+				"Máy Max/Plus nặng và to hơn, nên hỏi khách có quen cầm không",
+				"Máy cũ cần kiểm tra % pin vì giảm theo thời gian"
+			],
+			"upsell_ideas": [
+				"Pin dự phòng MagSafe",
+				"Củ sạc 30W"
+			]
+		},
+		{
+			"id": "compact_onehand",
+			"title": "Thích máy nhỏ gọn, dễ cầm một tay",
+			"customer_signals": [
+				"nhỏ gọn",
+				"một tay",
+				"bỏ túi",
+				"không thích máy to"
+			],
+			"clarifying_questions": [
+				"Có chấp nhận pin ít hơn để đổi lấy kích thước nhỏ không?"
+			],
+			"tiers": [
+				{
+					"budget": "Dưới 8 triệu",
+					"min_vnd": 0,
+					"max_vnd": 8000000,
+					"recommendations": [
+						{
+							"model": "iPhone SE (thế hệ 3)",
+							"condition": "used",
+							"reason": "Màn 4.7 inch, nhỏ nhất còn bán, có Touch ID.",
+							"price_from_vnd": 4700000
+						}
+					]
+				},
+				{
+					"budget": "10 - 25 triệu",
+					"min_vnd": 10000000,
+					"max_vnd": 25000000,
+					"recommendations": [
+						{
+							"model": "iPhone 13",
+							"condition": "used",
+							"reason": "Màn 6.1 inch, nhẹ khoảng 174g.",
+							"price_from_vnd": 8350000
+						},
+						{
+							"model": "iPhone 16",
+							"condition": "new",
+							"reason": "Màn 6.1 inch, nhẹ 170g, có Camera Control.",
+							"price_from_vnd": 19500000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"iPhone SE nhỏ và rẻ, iPhone 16 vẫn tương đối gọn với đầy đủ tính năng mới"
+			],
+			"cautions": [
+				"Từ iPhone 17 trở đi bản thường đã lên 6.3 inch, to hơn đời 16",
+				"Các dòng mini đã ngừng bán mới, nếu khách muốn thì chỉ có máy cũ và cần kiểm tra tồn kho"
+			],
+			"upsell_ideas": []
+		},
+		{
+			"id": "apple_intelligence",
+			"title": "Muốn dùng AI của Apple (Apple Intelligence, Siri AI)",
+			"customer_signals": [
+				"apple intelligence",
+				"ai",
+				"siri",
+				"trợ lý ảo",
+				"tóm tắt"
+			],
+			"clarifying_questions": [
+				"Khách có biết Apple Intelligence cần máy từ đời nào không?",
+				"Ngôn ngữ chính khách dùng là gì?"
+			],
+			"tiers": [
+				{
+					"budget": "20 - 28 triệu",
+					"min_vnd": 20000000,
+					"max_vnd": 28000000,
+					"recommendations": [
+						{
+							"model": "iPhone 16",
+							"condition": "new",
+							"reason": "Máy phổ thông rẻ nhất hỗ trợ Apple Intelligence đầy đủ.",
+							"price_from_vnd": 19500000
+						},
+						{
+							"model": "iPhone 17",
+							"condition": "new",
+							"reason": "Chip A19, 12 tháng bảo hành chính hãng.",
+							"price_from_vnd": 24500000
+						}
+					]
+				},
+				{
+					"budget": "Trên 28 triệu",
+					"min_vnd": 28000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 18 Pro",
+							"condition": "new",
+							"reason": "Thế hệ mới nhất hướng tới Siri AI.",
+							"price_from_vnd": 36900000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Apple Intelligence hoạt động trên iPhone 15 Pro trở lên và dòng iPhone 16 trở lên"
+			],
+			"cautions": [
+				"iPhone 15 và 15 Plus không hỗ trợ Apple Intelligence",
+				"Siri AI theo Apple có thể chưa khả dụng ở một số khu vực, cần kiểm tra theo thị trường Việt Nam"
+			],
+			"upsell_ideas": []
+		},
+		{
+			"id": "upgrade_old",
+			"title": "Đang dùng iPhone cũ (8, X, XR, 11), có nên nâng cấp?",
+			"customer_signals": [
+				"đang xài iphone 8",
+				"iphone x",
+				"iphone 11",
+				"lên đời",
+				"đổi máy"
+			],
+			"clarifying_questions": [
+				"Máy hiện tại đang gặp vấn đề gì (pin, chậm, hết cập nhật iOS)?",
+				"Có muốn thu cũ đổi mới không?",
+				"Ngân sách bù thêm?"
+			],
+			"tiers": [
+				{
+					"budget": "Bù ít, 10 - 16 triệu",
+					"min_vnd": 10000000,
+					"max_vnd": 16000000,
+					"recommendations": [
+						{
+							"model": "iPhone 13",
+							"condition": "used",
+							"reason": "Nhảy vọt về camera, màn OLED, pin.",
+							"price_from_vnd": 8350000
+						},
+						{
+							"model": "iPhone 14",
+							"condition": "used",
+							"reason": "Camera, pin ổn, bền.",
+							"price_from_vnd": 9800000
+						}
+					]
+				},
+				{
+					"budget": "Bù vừa, 16 - 26 triệu",
+					"min_vnd": 16000000,
+					"max_vnd": 26000000,
+					"recommendations": [
+						{
+							"model": "iPhone 16",
+							"condition": "new",
+							"reason": "Máy mới đủ dùng 5 năm.",
+							"price_from_vnd": 19500000
+						},
+						{
+							"model": "iPhone 17",
+							"condition": "new",
+							"reason": "Màn 120Hz, nhiều dung lượng hơn.",
+							"price_from_vnd": 24500000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Từ iPhone 8, X lên máy mới sẽ thấy khác biệt rõ ở màn hình, camera, pin và tốc độ",
+				"Thu cũ đổi mới giúp giảm số tiền bù"
+			],
+			"cautions": [
+				"iPhone 8, X đã bị giới hạn bản iOS mới và ứng dụng ngân hàng có thể không hỗ trợ",
+				"Nhắc khách sao lưu dữ liệu trước khi đổi"
+			],
+			"upsell_ideas": [
+				"Dịch vụ chuyển dữ liệu",
+				"Ốp lưng và kính"
+			]
+		},
+		{
+			"id": "upgrade_recent",
+			"title": "Đang dùng iPhone 13, 14, 15: có nên lên đời không?",
+			"customer_signals": [
+				"iphone 14",
+				"iphone 15",
+				"có nên lên đời",
+				"khác gì"
+			],
+			"clarifying_questions": [
+				"Khách đang chưa hài lòng điều gì (pin, camera, tốc độ)?",
+				"Máy hiện tại pin còn bao nhiêu %?"
+			],
+			"tiers": [
+				{
+					"budget": "Bù ít",
+					"min_vnd": 0,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 16",
+							"condition": "new",
+							"reason": "Nếu muốn Apple Intelligence và Camera Control.",
+							"price_from_vnd": 19500000
+						},
+						{
+							"model": "iPhone 17 Pro",
+							"condition": "new",
+							"reason": "Nếu muốn nâng cấp camera zoom 8x và hiệu năng.",
+							"price_from_vnd": 34000000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Thay pin có thể là cách tiết kiệm nếu máy vẫn tốt",
+				"Chỉ nên khuyên lên đời khi khách thật sự cần tính năng mới"
+			],
+			"cautions": [
+				"Tư vấn trung thực: nếu máy còn tốt thì có thể không cần đổi",
+				"Từ iPhone 15 lên 16 chủ yếu là AI, Camera Control, chip nhanh hơn"
+			],
+			"upsell_ideas": []
+		},
+		{
+			"id": "android_switch",
+			"title": "Chuyển từ Android sang iPhone",
+			"customer_signals": [
+				"đang dùng samsung",
+				"xiaomi",
+				"chuyển sang iphone",
+				"android"
+			],
+			"clarifying_questions": [
+				"Khách lo ngại điều gì (chuyển dữ liệu, cách dùng, hệ sinh thái)?",
+				"Có dùng smartwatch hay tai nghe không?"
+			],
+			"tiers": [
+				{
+					"budget": "12 - 25 triệu",
+					"min_vnd": 12000000,
+					"max_vnd": 25000000,
+					"recommendations": [
+						{
+							"model": "iPhone 15",
+							"condition": "used",
+							"reason": "Có USB-C quen thuộc, dễ làm quen.",
+							"price_from_vnd": 11500000
+						},
+						{
+							"model": "iPhone 16",
+							"condition": "new",
+							"reason": "Máy mới đủ dùng lâu dài.",
+							"price_from_vnd": 19500000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Có ứng dụng Chuyển sang iOS giúp chuyển danh bạ, tin nhắn, ảnh",
+				"iPhone giữ giá tốt khi bán lại"
+			],
+			"cautions": [
+				"Cần nói rõ khác biệt: không dùng thẻ nhớ, một số app Android không có bản iOS",
+				"Tin nhắn Zalo cần sao lưu riêng"
+			],
+			"upsell_ideas": [
+				"Dịch vụ chuyển dữ liệu",
+				"Cáp, củ sạc"
+			]
+		},
+		{
+			"id": "resale_value",
+			"title": "Quan tâm giữ giá, dễ bán lại",
+			"customer_signals": [
+				"giữ giá",
+				"bán lại",
+				"mất giá",
+				"đầu tư"
+			],
+			"clarifying_questions": [
+				"Khách dự định giữ máy bao lâu?"
+			],
+			"tiers": [
+				{
+					"budget": "Trên 20 triệu",
+					"min_vnd": 20000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 17 Pro",
+							"condition": "new",
+							"reason": "Dòng Pro thường giữ giá tốt.",
+							"price_from_vnd": 34000000
+						},
+						{
+							"model": "iPhone 17 Pro Max",
+							"condition": "new",
+							"reason": "Bản dung lượng lớn dễ bán lại.",
+							"price_from_vnd": 37000000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Các dòng Pro, Pro Max, máy còn nguyên hộp, nguyên seal, pin đẹp thường giữ giá tốt",
+				"Nên giữ hộp, hóa đơn, phụ kiện"
+			],
+			"cautions": [
+				"Không cam kết giá thu mua tương lai",
+				"Chỉ nói đây là xu hướng chung, giá thực tế phụ thuộc thị trường"
+			],
+			"upsell_ideas": []
+		},
+		{
+			"id": "foldable_new_tech",
+			"title": "Muốn trải nghiệm iPhone gập, công nghệ mới",
+			"customer_signals": [
+				"gập",
+				"fold",
+				"duo",
+				"công nghệ mới",
+				"màn hình lớn"
+			],
+			"clarifying_questions": [
+				"Khách có chấp nhận giá cao (khoảng 1,999 USD tại Mỹ) và chưa rõ một số thông số?",
+				"Dùng đa nhiệm, đọc tài liệu, hay chỉ muốn thử nghiệm?"
+			],
+			"tiers": [
+				{
+					"budget": "Trên 50 triệu",
+					"min_vnd": 50000000,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone Duo",
+							"condition": "new",
+							"reason": "Màn trong 7.6 inch, chip A20 Pro, Touch ID, IP68.",
+							"price_from_vnd": 54900000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Mở ra 7.6 inch phù hợp đa nhiệm, đọc, xem phim",
+				"Chip A20 Pro như iPhone 18 Pro"
+			],
+			"cautions": [
+				"Dung lượng lưu trữ, RAM, pin của Duo chưa xác minh trong dữ liệu, không khẳng định với khách",
+				"Khi gập dày khoảng 11.3 mm và nặng 254g",
+				"Máy mới, cần kiểm tra tồn kho thực tế"
+			],
+			"upsell_ideas": []
+		},
+		{
+			"id": "second_phone",
+			"title": "Mua làm máy phụ, máy dự phòng",
+			"customer_signals": [
+				"máy phụ",
+				"dự phòng",
+				"chạy xe",
+				"thêm sim"
+			],
+			"clarifying_questions": [
+				"Máy phụ để làm gì (sim số thứ hai, chạy app, camera)?"
+			],
+			"tiers": [
+				{
+					"budget": "Dưới 8 triệu",
+					"min_vnd": 0,
+					"max_vnd": 8000000,
+					"recommendations": [
+						{
+							"model": "iPhone 11",
+							"condition": "used",
+							"reason": "Rẻ, đủ dùng.",
+							"price_from_vnd": 4400000
+						},
+						{
+							"model": "iPhone SE (thế hệ 3)",
+							"condition": "used",
+							"reason": "Nhỏ gọn, bền.",
+							"price_from_vnd": 4700000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Máy cũ rẻ làm máy phụ rất hợp lý, hỗ trợ eSIM giúp dùng 2 số"
+			],
+			"cautions": [
+				"Kiểm tra máy có hỗ trợ eSIM (từ iPhone XS, XR trở lên)",
+				"Máy đời cũ không nên dùng làm máy chính cho ngân hàng"
+			],
+			"upsell_ideas": []
+		},
+		{
+			"id": "worry_used_quality",
+			"title": "Lo lắng chất lượng máy cũ",
+			"customer_signals": [
+				"máy cũ có tốt không",
+				"sợ lừa",
+				"máy dựng",
+				"đã thay linh kiện",
+				"icloud"
+			],
+			"clarifying_questions": [
+				"Khách lo điều gì nhất (pin, màn, linh kiện thay, khóa iCloud)?"
+			],
+			"tiers": [
+				{
+					"budget": "Mọi tầm giá",
+					"min_vnd": 0,
+					"max_vnd": null,
+					"recommendations": [
+						{
+							"model": "iPhone 14",
+							"condition": "used",
+							"reason": "Ví dụ máy cũ phổ biến, dễ kiểm tra.",
+							"price_from_vnd": 9800000
+						},
+						{
+							"model": "iPhone 15",
+							"condition": "used",
+							"reason": "Máy cũ đời mới, thường còn bảo hành hãng nếu còn thời hạn.",
+							"price_from_vnd": 11500000
+						}
+					]
+				}
+			],
+			"selling_points": [
+				"Cung cấp: IMEI, % pin, tình trạng linh kiện, bảo hành, đổi trả trong thời hạn",
+				"Cho khách kiểm tra máy tại cửa hàng"
+			],
+			"cautions": [
+				"Không cam kết điều không có trong chính sách",
+				"Luôn nói rõ máy đã thay linh kiện (nếu có)"
+			],
+			"upsell_ideas": []
+		}
+	]
+}

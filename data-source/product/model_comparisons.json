@@ -1,0 +1,252 @@
+{
+	"meta": {
+		"purpose": "So sánh các đời máy để chatbot trả lời câu hỏi 'A hay B', 'khác gì', 'có nên nâng cấp'.",
+		"source": "Dựa trên iphone_models.json",
+		"total_comparisons": 12
+	},
+	"comparisons": [
+		{
+			"a": "iPhone 16",
+			"b": "iPhone 17",
+			"summary": "iPhone 17 nâng lên màn 6.3 inch 120Hz, camera trước 18MP, bản base 256GB.",
+			"key_differences": [
+				"Màn: 6.1 inch 60Hz so với 6.3 inch 120Hz",
+				"Chip: A18 so với A19",
+				"Camera trước: 12MP so với 18MP Center Stage",
+				"Dung lượng: 128GB so với 256GB"
+			],
+			"choose_a_if": [
+				"Ngân sách thấp hơn",
+				"Thích máy nhỏ gọn hơn"
+			],
+			"choose_b_if": [
+				"Muốn màn mượt 120Hz",
+				"Thích selfie, gọi video",
+				"Muốn dùng lâu dài"
+			],
+			"verdict": "iPhone 17 đáng tiền hơn nếu chênh lệch giá không quá lớn."
+		},
+		{
+			"a": "iPhone 17",
+			"b": "iPhone 17 Pro",
+			"summary": "Pro có thêm camera tele, RAM 12GB, buồng hơi tản nhiệt, thân nhôm unibody.",
+			"key_differences": [
+				"Camera: 2 camera so với 3 camera 48MP",
+				"RAM: 8GB so với 12GB",
+				"Chip: A19 so với A19 Pro",
+				"Cân nặng: 177g so với 206g"
+			],
+			"choose_a_if": [
+				"Dùng thông thường",
+				"Muốn nhẹ, rẻ hơn"
+			],
+			"choose_b_if": [
+				"Quay chụp nhiều, cần zoom",
+				"Chơi game nặng, làm việc nặng"
+			],
+			"verdict": "Không phải ai cũng cần Pro, chọn theo nhu cầu zoom và hiệu năng."
+		},
+		{
+			"a": "iPhone 17 Pro",
+			"b": "iPhone 18 Pro",
+			"summary": "iPhone 18 Pro dùng chip A20 Pro 2nm và camera chính khẩu độ biến thiên.",
+			"key_differences": [
+				"Chip: A19 Pro so với A20 Pro",
+				"iOS 27 so với iOS 26 khi ra mắt",
+				"Camera chính: khẩu độ cố định so với khẩu độ biến thiên",
+				"Màu: Silver/Cosmic Orange/Deep Blue so với Black/Silver/Glacier/Burgundy"
+			],
+			"choose_a_if": [
+				"Muốn tiết kiệm",
+				"Không cần tính năng mới nhất"
+			],
+			"choose_b_if": [
+				"Muốn máy mới nhất, dùng 5 năm trở lên"
+			],
+			"verdict": "Nếu đã có iPhone 17 Pro thì chưa cần nâng cấp."
+		},
+		{
+			"a": "iPhone 18 Pro",
+			"b": "iPhone 18 Pro Max",
+			"summary": "Pro Max có màn lớn hơn và pin dài hơn đáng kể.",
+			"key_differences": [
+				"Màn: 6.3 inch so với 6.9 inch",
+				"Cân nặng: 211g so với 249g",
+				"Pin dùng thông thường: tới 23 giờ so với tới 29 giờ (Apple)",
+				"Giá: Pro Max cao hơn"
+			],
+			"choose_a_if": [
+				"Thích máy gọn, nhẹ"
+			],
+			"choose_b_if": [
+				"Cần pin lâu, màn lớn"
+			],
+			"verdict": "Chọn theo thói quen cầm nắm và nhu cầu pin."
+		},
+		{
+			"a": "iPhone 18 Pro Max",
+			"b": "iPhone Duo",
+			"summary": "Duo là máy gập, 7.6 inch khi mở, giá cao hơn, Touch ID thay Face ID.",
+			"key_differences": [
+				"Hình thức: thanh kẹo so với gập",
+				"Sinh trắc học: Face ID so với Touch ID",
+				"Màn: 6.9 inch so với 7.6 inch khi mở",
+				"Giá: $1,299 so với $1,999 tại Mỹ"
+			],
+			"choose_a_if": [
+				"Muốn máy ổn định, camera tốt, giá thấp hơn"
+			],
+			"choose_b_if": [
+				"Muốn đa nhiệm, màn lớn, thích công nghệ mới"
+			],
+			"verdict": "Duo dành cho người thích trải nghiệm, Pro Max an toàn hơn."
+		},
+		{
+			"a": "iPhone 17",
+			"b": "iPhone Air",
+			"summary": "Air siêu mỏng 5.6mm nhưng chỉ 1 camera và pin nhỏ hơn.",
+			"key_differences": [
+				"Độ dày: 8.25mm so với 5.64mm",
+				"Camera sau: 2 so với 1",
+				"Chip: A19 so với A19 Pro",
+				"Giá: $799 so với $999"
+			],
+			"choose_a_if": [
+				"Muốn pin ổn, camera tốt, giá thấp hơn"
+			],
+			"choose_b_if": [
+				"Chuộng thiết kế mỏng nhẹ, thời trang"
+			],
+			"verdict": "Air hợp với người ưu tiên thiết kế, 17 hợp với người ưu tiên thực dụng."
+		},
+		{
+			"a": "iPhone 15 Pro",
+			"b": "iPhone 16",
+			"summary": "15 Pro cũ có titan và 120Hz, 16 mới có Apple Intelligence và Camera Control.",
+			"key_differences": [
+				"Màn: 120Hz so với 60Hz",
+				"Chất liệu: titan so với nhôm",
+				"Chip: A17 Pro so với A18",
+				"Apple Intelligence: có trên cả hai"
+			],
+			"choose_a_if": [
+				"Muốn màn 120Hz, camera tele, chấp nhận máy cũ"
+			],
+			"choose_b_if": [
+				"Muốn máy mới nguyên seal, bảo hành chính hãng"
+			],
+			"verdict": "Tùy việc ưu tiên máy cũ cấu hình cao hay máy mới."
+		},
+		{
+			"a": "iPhone 14",
+			"b": "iPhone 15",
+			"summary": "iPhone 15 có USB-C, Dynamic Island, camera 48MP.",
+			"key_differences": [
+				"Cổng sạc: Lightning so với USB-C",
+				"Dynamic Island: chỉ có từ 15 ở bản thường",
+				"Camera chính: 12MP so với 48MP"
+			],
+			"choose_a_if": [
+				"Ngân sách thấp"
+			],
+			"choose_b_if": [
+				"Muốn USB-C, camera tốt hơn"
+			],
+			"verdict": "iPhone 15 đáng chênh nếu giá cũ không cao hơn nhiều."
+		},
+		{
+			"a": "iPhone 13",
+			"b": "iPhone 14",
+			"summary": "Nâng cấp nhỏ: camera trước tự lấy nét, chip tương tự.",
+			"key_differences": [
+				"Camera trước tự lấy nét: có ở 14",
+				"Chip: cùng họ A15",
+				"Thêm Crash Detection, SOS vệ tinh trên 14"
+			],
+			"choose_a_if": [
+				"Muốn rẻ nhất có thể"
+			],
+			"choose_b_if": [
+				"Muốn tính năng an toàn mới"
+			],
+			"verdict": "Chênh lệch nhỏ, chọn máy đẹp hơn và pin cao hơn."
+		},
+		{
+			"a": "iPhone 16e",
+			"b": "iPhone 17e",
+			"summary": "Cả hai là dòng giá rẻ. 17e dùng chip A19 và bản base 256GB.",
+			"key_differences": [
+				"Chip: A18 so với A19",
+				"Dung lượng base: 128GB so với 256GB",
+				"MagSafe: 16e không có, 17e có",
+				"Giá khởi điểm cùng $599"
+			],
+			"choose_a_if": [
+				"Mua giá rẻ hơn nếu có ưu đãi"
+			],
+			"choose_b_if": [
+				"Muốn MagSafe, dung lượng lớn"
+			],
+			"verdict": "17e ngon hơn nếu giá tương đương."
+		},
+		{
+			"a": "iPhone 11",
+			"b": "iPhone 13",
+			"summary": "13 hơn rõ về màn OLED, camera, pin, 5G.",
+			"key_differences": [
+				"Màn: LCD so với OLED",
+				"5G: 11 không có, 13 có",
+				"Chip: A13 so với A15"
+			],
+			"choose_a_if": [
+				"Ngân sách rất hạn chế"
+			],
+			"choose_b_if": [
+				"Muốn dùng lâu hơn, chụp đẹp hơn"
+			],
+			"verdict": "Nên khuyên 13 nếu ngân sách cho phép."
+		},
+		{
+			"a": "Máy mới",
+			"b": "Máy cũ like new",
+			"summary": "So sánh chung giữa mua máy mới và máy cũ.",
+			"key_differences": [
+				"Bảo hành: hãng 12 tháng so với bảo hành cửa hàng",
+				"Giá: máy cũ thấp hơn đáng kể",
+				"Pin: máy mới 100%, máy cũ có hao mòn",
+				"Mất giá: máy mới mất giá nhanh trong năm đầu"
+			],
+			"choose_a_if": [
+				"Muốn bảo hành hãng",
+				"Muốn pin 100%"
+			],
+			"choose_b_if": [
+				"Ngân sách thấp hơn",
+				"Muốn lên model cao hơn với cùng ngân sách"
+			],
+			"verdict": "Tư vấn theo ngân sách và mức độ an tâm khách cần."
+		}
+	],
+	"upgrade_paths": [
+		{
+			"from": "iPhone 8 / X",
+			"to_recommended": "iPhone 13 trở lên",
+			"reason": "Hết hỗ trợ bản iOS mới, màn LCD hoặc OLED cũ, pin yếu."
+		},
+		{
+			"from": "iPhone 11 / XR",
+			"to_recommended": "iPhone 14 hoặc 16",
+			"reason": "Hỗ trợ 5G, OLED, pin tốt hơn."
+		},
+		{
+			"from": "iPhone 12 / 13",
+			"to_recommended": "iPhone 15 trở lên",
+			"reason": "USB-C, camera 48MP."
+		},
+		{
+			"from": "iPhone 14 / 15",
+			"to_recommended": "Chỉ nên nâng cấp khi cần Apple Intelligence hoặc camera mới",
+			"reason": "Chênh lệch không quá lớn."
+		}
+	]
+}
