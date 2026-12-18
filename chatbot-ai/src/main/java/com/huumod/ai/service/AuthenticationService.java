@@ -232,7 +232,7 @@ public class AuthenticationService {
                 .issuer("huumod.com")
                 .issueTime(new Date())
                 .expirationTime(new Date(
-                        Instant.now().plus(validateDuration, ChronoUnit.MINUTES).toEpochMilli()
+                        Instant.now().plus(validateDuration, ChronoUnit.SECONDS).toEpochMilli()
                 ))
                 .jwtID(UUID.randomUUID().toString())
                 .claim("scope", buildScope(user))
