@@ -1,7 +1,7 @@
-package com.huumod.ai.identity.mapper;
+package com.huumod.ai.chat.mapper;
 
-import com.huumod.ai.identity.dto.response.ConversationResponse;
-import com.huumod.ai.identity.entity.Conversation;
+import com.huumod.ai.chat.dto.response.ConversationResponse;
+import com.huumod.ai.chat.entity.Conversation;
 import org.mapstruct.Mapper;
 
 import java.util.List;

@@ -14,10 +14,12 @@ import lombok.experimental.NonFinal;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.context.annotation.Bean;
+import org.springframework.core.io.ClassPathResource;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.ObjectMapper;
 
 import java.io.File;
+import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
@@ -55,37 +57,34 @@ public class ApplicationConfigInit {
         };
     }
 
-    private void createAdmin() {
-        File file = new File(FILE_PATH + "user.json");
-
-        User[] users = objectMapper.readValue(file, User[].class);
+    private void createAdmin() throws IOException {
+        User[] users = objectMapper
+                .readValue(new ClassPathResource("data-source/user/user.json").getInputStream(), User[].class);
 
         List<User> userAdmin = Arrays.stream(users)
-                .filter(get -> get.getId() != null)
+                .filter(user -> user.getId() != null)
                 .toList();
 
         userRepository.saveAll(userAdmin);
     }
 
-    private void createPermissions() {
-        File file = new File(FILE_PATH + "permissions.json");
-
-        Permission[] permissions = objectMapper.readValue(file, Permission[].class);
+    private void createPermissions() throws IOException {
+        Permission[] permissions = objectMapper
+                .readValue(new ClassPathResource("data-source/user/permissions.json").getInputStream(), Permission[].class);
 
         List<Permission> permissionList = Arrays.stream(permissions)
-                .filter(get -> get.getName() != null)
+                .filter(permission -> permission.getName() != null)
                 .toList();
 
         permissionRepository.saveAll(permissionList);
     }
 
-    private void createRole() {
-        File file = new File(FILE_PATH + "/roles.json");
-
-        Role[] roles = objectMapper.readValue(file, Role[].class);
+    private void createRole() throws IOException {
+        Role[] roles = objectMapper
+                .readValue(new ClassPathResource("data-source/user/roles.json").getInputStream(), Role[].class);
 
         List<Role> roleList = Arrays.stream(roles)
-                .filter(get -> get.getName() != null)
+                .filter(role -> role.getName() != null)
                 .toList();
 
         roleRepository.saveAll(roleList);

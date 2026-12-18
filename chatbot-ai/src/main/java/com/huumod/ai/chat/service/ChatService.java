@@ -1,16 +1,16 @@
-package com.huumod.ai.identity.service;
+package com.huumod.ai.chat.service;
 
 import com.huumod.ai.constant.MessageRole;
 import com.huumod.ai.constant.MessageStatus;
 import com.huumod.ai.common.PageResponse;
-import com.huumod.ai.identity.dto.request.ChatMessageRequest;
-import com.huumod.ai.identity.dto.response.ChatMessageResponse;
-import com.huumod.ai.identity.dto.response.ChatTurnResponse;
-import com.huumod.ai.identity.entity.ChatMessage;
+import com.huumod.ai.chat.dto.request.ChatMessageRequest;
+import com.huumod.ai.chat.dto.response.ChatMessageResponse;
+import com.huumod.ai.chat.dto.response.ChatTurnResponse;
+import com.huumod.ai.chat.entity.ChatMessage;
 import com.huumod.ai.exception.AppException;
 import com.huumod.ai.exception.ErrorCode;
-import com.huumod.ai.identity.mapper.ChatMessageMapper;
-import com.huumod.ai.identity.repository.ChatMessageRepository;
+import com.huumod.ai.chat.mapper.ChatMessageMapper;
+import com.huumod.ai.chat.repository.ChatMessageRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.FieldDefaults;

@@ -1,4 +1,4 @@
-package com.huumod.ai.identity.dto.request;
+package com.huumod.ai.chat.dto.request;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

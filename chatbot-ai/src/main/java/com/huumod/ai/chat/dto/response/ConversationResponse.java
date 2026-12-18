@@ -1,4 +1,4 @@
-package com.huumod.ai.identity.dto.response;
+package com.huumod.ai.chat.dto.response;
 
 import lombok.*;
 import lombok.experimental.FieldDefaults;

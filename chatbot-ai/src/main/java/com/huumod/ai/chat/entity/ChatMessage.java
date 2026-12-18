@@ -1,4 +1,4 @@
-package com.huumod.ai.identity.entity;
+package com.huumod.ai.chat.entity;
 
 import com.huumod.ai.constant.MessageRole;
 import com.huumod.ai.constant.MessageStatus;

@@ -2,11 +2,11 @@ package com.huumod.ai.chat.controller;
 
 import com.huumod.ai.common.ApiResponse;
 import com.huumod.ai.common.PageResponse;
-import com.huumod.ai.identity.dto.request.ConversationRequest;
-import com.huumod.ai.identity.dto.response.ConversationResponse;
-import com.huumod.ai.identity.dto.response.ChatMessageResponse;
-import com.huumod.ai.identity.service.ChatService;
-import com.huumod.ai.identity.service.ConversationService;
+import com.huumod.ai.chat.dto.request.ConversationRequest;
+import com.huumod.ai.chat.dto.response.ConversationResponse;
+import com.huumod.ai.chat.dto.response.ChatMessageResponse;
+import com.huumod.ai.chat.service.ChatService;
+import com.huumod.ai.chat.service.ConversationService;
 import jakarta.validation.Valid;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

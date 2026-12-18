@@ -1,14 +1,14 @@
-package com.huumod.ai.identity.service;
+package com.huumod.ai.chat.service;
 
 import com.huumod.ai.common.PageResponse;
-import com.huumod.ai.identity.dto.request.ConversationRequest;
-import com.huumod.ai.identity.dto.response.ConversationResponse;
-import com.huumod.ai.identity.entity.Conversation;
+import com.huumod.ai.chat.dto.request.ConversationRequest;
+import com.huumod.ai.chat.dto.response.ConversationResponse;
+import com.huumod.ai.chat.entity.Conversation;
 import com.huumod.ai.exception.AppException;
 import com.huumod.ai.exception.ErrorCode;
-import com.huumod.ai.identity.mapper.ConversationMapper;
-import com.huumod.ai.identity.repository.ChatMessageRepository;
-import com.huumod.ai.identity.repository.ConversationRepository;
+import com.huumod.ai.chat.mapper.ConversationMapper;
+import com.huumod.ai.chat.repository.ChatMessageRepository;
+import com.huumod.ai.chat.repository.ConversationRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.FieldDefaults;
@@ -35,7 +35,7 @@ public class ConversationService {
     final ConversationRepository conversationRepository;
     final ChatMessageRepository chatMessageRepository;
 
-    @Value("${spring.ai.google.genai.chat.model:gemini-flash-lite-latest}")
+    @Value("${spring.ai.google.genai.chat.options.model:gemini-flash-lite-latest}")
     private String model;
 
     public ConversationResponse create(ConversationRequest request) {

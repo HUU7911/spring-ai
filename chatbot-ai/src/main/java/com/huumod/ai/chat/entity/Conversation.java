@@ -1,4 +1,4 @@
-package com.huumod.ai.identity.entity;
+package com.huumod.ai.chat.entity;
 
 import lombok.*;
 import lombok.experimental.FieldDefaults;

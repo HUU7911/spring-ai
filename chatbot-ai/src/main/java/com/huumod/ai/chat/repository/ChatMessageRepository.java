@@ -1,7 +1,7 @@
-package com.huumod.ai.identity.repository;
+package com.huumod.ai.chat.repository;
 
 import com.huumod.ai.constant.MessageStatus;
-import com.huumod.ai.identity.entity.ChatMessage;
+import com.huumod.ai.chat.entity.ChatMessage;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.mongodb.repository.MongoRepository;
