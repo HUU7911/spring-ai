@@ -13,6 +13,7 @@ import org.springframework.stereotype.Component;
 
 import javax.crypto.spec.SecretKeySpec;
 import java.nio.charset.StandardCharsets;
+import java.util.Objects;
 
 @Component
 @RequiredArgsConstructor
@@ -26,28 +27,21 @@ public class CustomJwtDecode implements JwtDecoder {
     private NimbusJwtDecoder nimbusJwtDecoder;
 
     private synchronized NimbusJwtDecoder getDecoder() {
-        if (nimbusJwtDecoder == null) {
+        if (Objects.isNull(nimbusJwtDecoder)) {
             byte[] keyBytes = signerKey.getBytes(StandardCharsets.UTF_8);
 
             if (keyBytes.length < 32) {
-                throw new IllegalStateException(
-                        "JWT HS256 secret must contain at least 32 bytes"
-                );
+                throw new IllegalStateException("JWT HS256 secret must contain at least 32 bytes");
             }
 
-            SecretKeySpec secretKey = new SecretKeySpec(
-                    keyBytes,
-                    "HmacSHA256"
-            );
+            SecretKeySpec secretKey = new SecretKeySpec(keyBytes, "HmacSHA256");
 
             nimbusJwtDecoder = NimbusJwtDecoder
                     .withSecretKey(secretKey)
                     .macAlgorithm(MacAlgorithm.HS256)
                     .build();
 
-            nimbusJwtDecoder.setJwtValidator(
-                    JwtValidators.createDefaultWithIssuer("huumod.com")
-            );
+            nimbusJwtDecoder.setJwtValidator(JwtValidators.createDefaultWithIssuer("huumod.com"));
         }
 
         return nimbusJwtDecoder;

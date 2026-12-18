@@ -22,12 +22,8 @@ public class GlobalExceptionHandler {
     ResponseEntity<ApiResponse> handleException(Exception e) {
         ApiResponse apiResponse = new ApiResponse();
 
-        e.printStackTrace();
-
         apiResponse.setCode(ErrorCode.UNCATEGORIZED.getCode());
         apiResponse.setMessage(ErrorCode.UNCATEGORIZED.getMessage());
-
-        apiResponse.setMessage(e.getMessage());
 
         return ResponseEntity
                 .badRequest()
@@ -86,13 +82,13 @@ public class GlobalExceptionHandler {
 
         apiResponse.setCode(errorCode.getCode());
         apiResponse.setMessage(Objects.nonNull(attributes) ?
-                mappAttribute(errorCode.getMessage(), attributes)
+                mapAttribute(errorCode.getMessage(), attributes)
                 : errorCode.getMessage());
 
         return ResponseEntity.badRequest().body(apiResponse);
     }
 
-    private String mappAttribute(String message, Map<String, Object> attributes) {
+    private String mapAttribute(String message, Map<String, Object> attributes) {
         String minValue = attributes.get(MIN_ATTRIBUTE).toString();
 
         return message.replace("{" + MIN_ATTRIBUTE + "}", minValue);

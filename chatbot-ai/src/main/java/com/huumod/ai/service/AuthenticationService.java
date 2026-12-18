@@ -25,7 +25,6 @@ import lombok.experimental.FieldDefaults;
 import lombok.experimental.NonFinal;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.util.CollectionUtils;
@@ -92,8 +91,6 @@ public class AuthenticationService {
                     .orElseThrow(() -> new AppException(ErrorCode.USER_NOT_EXISTS))
                 : userRepository.findByUsername(request.getUsername())
                     .orElseThrow(() -> new AppException(ErrorCode.USER_NOT_EXISTS));
-
-        PasswordEncoder passwordEncoder = new BCryptPasswordEncoder(20);
 
         boolean authenticated = passwordEncoder.matches(request.getPassword(), user.getPassword());
 
