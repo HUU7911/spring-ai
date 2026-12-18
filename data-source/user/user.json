@@ -1,22 +1,22 @@
 [
-  {
-	"id" : "5c79a57d-ff70-497a-961a-1caf0407ca49",
-	"username": "trihuu",
-	"password": "trihuutran7911.com",
-	"firstName": "tran",
-	"lastName": "huu",
-	"email": "trihuutran4@gmail.com",
-	"roles": [
-	  {
-		"name": "ADMIN",
-		"description": "has role admin",
-		"permissions" : [
-		  {
-			"name": "POST",
-			"description": "matches post"
-		  }
+	{
+		"id": "5c79a57d-ff70-497a-961a-1caf0407ca49",
+		"username": "trihuu",
+		"password": "trihuutran7911.com",
+		"firstName": "tran",
+		"lastName": "huu",
+		"email": "trihuutran4@gmail.com",
+		"roles": [
+			{
+				"name": "ADMIN",
+				"description": "has role admin",
+				"permissions": [
+					{
+						"name": "POST",
+						"description": "matches post"
+					}
+				]
+			}
 		]
-	  }
-	]
-  }
+	}
 ]
